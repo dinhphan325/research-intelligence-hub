@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-11-28T02:48:20.009274+00:00",
+  "updated_at": "2026-11-29T02:51:54.555981+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.03691",
+      "title": "Does FinTech Innovation Improve Traditional Banks’ Operating Efficiency and Risk? Empirical Evidence from Patent Filings",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-27",
+      "authors": "Libing Fang, Xindan Li, Avanidhar Subrahmanyam, Ke Zhang",
+      "doi": "https://doi.org/10.1287/mnsc.2025.03691",
+      "url": "https://doi.org/10.1287/mnsc.2025.03691",
+      "abstract": "We empirically examine the link between bank-specific innovations in financial technology (FinTech) and traditional banks’ fundamentals. We propose a new measure for FinTech innovation as the textual similarity of banks’ patent filings to standard FinTech policy documents. We show that FinTech innovation implies enhanced efficiency, profitability, and operating capacity (e.g., cost management, funding and lending activity). FinTech also ameliorates banks’ risk measures, including overall risk (Z-score), the liquidity, and nonperforming loan ratios. Our heterogeneity analysis suggests that banks with stronger managerial capacity and higher labor intensity derive moderately greater benefits from FinTech innovations. Further analysis reveals that FinTech-driven lending expansions focus on unsecured and low-risk loans, with technological specializations in cloud computing. We also find supportive evidence that expanding innovation in artificial intelligence and blockchain can yield performance gains to commercial banks. This paper was accepted by Kay Giesecke, finance. Funding: X. Li acknowledges support by the National Natural Science Foundation of China [Grants 72495151 and 72342024]. L. Fang acknowledges support by the National Natural Science Foundation of China [Grants 72371126 and 72595843]. K. Zhang acknowledges support by the National Natural Science Foundation of China [Grants 72473063 and W2411065]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.03691 .",
+      "score": 76,
+      "topics": [
+        "Corporate Finance",
+        "AI",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
     {
       "id": "https://doi.org/10.1093/rof/rfag056",
       "title": "Programmable Repayment: Risk-Sharing and Enforcement Through the Payment Platform",
@@ -2880,7 +2901,7 @@
       "journal": "Journal of Political Economy",
       "discipline": "Economics",
       "date": "2026-10-30",
-      "authors": "Nicola Persico",
+      "authors": "Nicola G. Persico",
       "doi": "https://doi.org/10.1086/743332",
       "url": "https://doi.org/10.1086/743332",
       "abstract": "Two office-motivated politicians compete for power by making promises to citizens. Unlike in voting models, a citizens' political activity is observable and subject to retaliation if the citizen happens to back the wrong politician. In equilibrium, a citizen supports the politician that is expected to win the political contest, not the one who promises her the most. Consequently, the incentives for politicians to redistribute resources and provide public goods are different from those in voting models. Citizens who are better able to coordinate with others receive more resources in equilibrium. Transition to democracy is not voluntary in this model.",
@@ -5881,7 +5902,7 @@
       "journal": "American Economic Review",
       "discipline": "Economics",
       "date": "2026-10-01",
-      "authors": "Jacob Glazer, Ariel Rubinstein",
+      "authors": "Jacob Glazer, Ariel M. Rubinstein",
       "doi": "https://doi.org/10.1257/aer.20251879",
       "url": "https://doi.org/10.1257/aer.20251879",
       "abstract": "A principal decides which party deserves a prize. Only the parties observe the state that determines who is deserving. The principal gives each party a text describing the conditions under which that party deserves the prize and asks each to report the state. The parties are nonstrategic. Each activates a known cheating procedure whose outcome depends on the state and on the text. Implementation is achieved if, whenever the parties disagree, the liar is identified by the “one-way cheating principle”: The truthful party is the unique party who could not have produced his story had the rival's story been true. (JEL D82, D91)",
@@ -8850,7 +8871,7 @@
       "journal": "American Economic Review",
       "discipline": "Economics",
       "date": "2026-08-28",
-      "authors": "Manasvini Singh, Atheendar S. Venkataramani",
+      "authors": "Manasvini Singh, Atheendar Venkataramani",
       "doi": "https://doi.org/10.1257/aer.20240701",
       "url": "https://doi.org/10.1257/aer.20240701",
       "abstract": "We document how deepening resource scarcity results in rationing on the basis of race in a high-stakes setting: health care. Using detailed, time stamped data on 107,000 inpatient admissions to a large health system, we find that in-hospital mortality increases for Black but not White patients as hospitals reach capacity. These findings are not explained by differential patient selection. We identify rationing by wait times as a mechanism, documenting that sicker Black patients wait longer for care than healthier White patients at almost all capacity levels. Text analysis of unstructured clinical notes reveals rationing of provider effort as another mechanism. (JEL I11, I12, I14, J15)",
