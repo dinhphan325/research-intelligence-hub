@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-11-29T02:51:54.555981+00:00",
+  "updated_at": "2026-11-30T02:56:14.056449+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104406",
+      "title": "The rise of anti-activist poison pills",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-11-28",
+      "authors": "Ofer Eldar, Tanja Kirmse, Michael D. Wittry",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104406",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104406",
+      "abstract": "We examine the contractual evolution of poison pill design, focusing on lower ownership triggers, acting-in-concert provisions, and synthetic equity clauses that tailor pills to defend against shareholder activism. Using novel data on hedge funds’ access to SEC filings as a proxy for intervention threats, we find that firms facing heightened activist threats are more likely to adopt anti-activist pills. Relative to comparable firms under activist scrutiny, pill adopters experience fewer subsequent activist interventions and appear less likely to pursue activist-favored policies, such as reduced investment. These findings contribute to policy debates over defensive measures against activist interventions.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
     {
       "id": "https://doi.org/10.1287/mnsc.2025.03691",
       "title": "Does FinTech Innovation Improve Traditional Banks’ Operating Efficiency and Risk? Empirical Evidence from Patent Filings",
@@ -21,6 +40,23 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1111/1911-3846.70104",
+      "title": "Intended and Unintended Consequences of the FASB 's Revised Liability Definition: Evidence From Constructive Obligations",
+      "journal": "Contemporary Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-27",
+      "authors": "Shannon Garavaglia, Cassie Mongold, Brian J. White",
+      "doi": "https://doi.org/10.1111/1911-3846.70104",
+      "url": "https://doi.org/10.1111/1911-3846.70104",
+      "abstract": "We examine consequences of the FASB's recent revision to the liability definition, which repositions “present obligation” to emphasize obligation existence over future economic outflows as the primary defining characteristic of a liability. The new definition achieves its intended effect: Individuals place greater weight on present obligations and less weight on future outflows when identifying liabilities. However, individuals are also substantially less likely to identify constructive liabilities arising from customary business practices—a result arguably inconsistent with the FASB's intent. Additional experiments establish that differential emphasis drives this effect and that individuals apply a legal standard when assessing whether an obligation exists—one that customary practice does not meet. We also find the new definition biases experienced accounting professionals toward nonrecognition and provides a basis for resisting future standards proposing the recognition of constructive liabilities. Interviews with professional investors reveal strong demand for information about constructive liabilities, suggesting a misalignment between the revised definition and users' information needs.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S65924262"
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag056",
@@ -447,7 +483,7 @@
       "authors": "Samuel G Goldberg, H Tai Lam",
       "doi": "https://doi.org/10.1093/qje/qjag058",
       "url": "https://doi.org/10.1093/qje/qjag058",
-      "abstract": "We study how generative artificial intelligence (GenAI) affects creative goods markets using data from a large stock images marketplace. In December 2022, the platform announced it would allow artists to sell GenAI-produced images, subject to two conditions: all GenAI images must be labeled, and GenAI would be prohibited in certain markets. We exploit this policy variation using a difference-in-differences design. We estimate a 136% increase in image production and 47% increase in active artists, accompanied by a 15% decline in non-GenAI production and 29% decline in non-GenAI active artists. On the demand side, total sales increase by 82%, but non-GenAI sales fall by 28% and non-GenAI sales rates decline by 3 percentage points. We use image embeddings to develop novel measures of image quality, characteristics, and market composition.We find that quality (measured as predicted sales probability) increases by 9 percentage points overall and 2 percentage points for non-GenAI content, suggesting low-quality non-GenAI artists exit. Our product characteristic measures indicate that GenAI production is heavily concentrated in characteristic space, potentially limiting the value of these images to the market. Non-GenAI production responds to GenAI by differentiating into niches. We discuss implications for copyright policy and the longer-run sustainability of original creative work.",
+      "abstract": "We study how generative artificial intelligence (GenAI) affects creative goods markets using data from a large stock images marketplace. In December 2022, the platform announced it would allow artists to sell GenAI-produced images, subject to two conditions: all GenAI images must be labeled, and GenAI would be prohibited in certain markets. We exploit this policy variation using a difference-in-differences design. We estimate a 136% increase in image production and 47% increase in active artists, accompanied by a 15% decline in non-GenAI production and 29% decline in non-GenAI active artists. On the demand side, total sales increase by 82%, but non-GenAI sales fall by 28% and non-GenAI sales rates decline by 3 percentage points. We use image embeddings to develop novel measures of image quality, characteristics, and market composition. We find that quality (measured as predicted sales probability) increases by 9 percentage points overall and 2 percentage points for non-GenAI content, suggesting low-quality non-GenAI artists exit. Our product characteristic measures indicate that GenAI production is heavily concentrated in characteristic space, potentially limiting the value of these images to the market. Non-GenAI production responds to GenAI by differentiating into niches. We discuss implications for copyright policy and the longer-run sustainability of original creative work.",
       "score": 71,
       "topics": [
         "ESG",
@@ -1411,7 +1447,7 @@
       "authors": "Peter Levell, Martin O’Connell, Kate Smith",
       "doi": "https://doi.org/10.1086/744933",
       "url": "https://doi.org/10.1086/744933",
-      "abstract": "Aggregate price shocks generate unequal welfare losses both across and within income groups.Policymakers face a trade-off: price subsidies direct more support to households facing larger losses, but create inefficiencies, while transfers are less distortionary but harder to target.We develop and implement a framework to quantify this trade-off using rich panel data on households' energy spending and incomes, alongside price and policy variation from the 2022-23 European Energy Crisis.Absent policy intervention, average household welfare losses would have equalled 6% of income, with some households facing much larger losses.The combination of an energy-price subsidy and universal transfers reduced both the mean and dispersion of losses, but incurred efficiency costs equal to 12% of total relief-package revenue costs.Optimal policy entails a strictly positive price subsidy, though its level is lower when transfers can be targeted using income and prior energy usage.",
+      "abstract": "Aggregate price shocks generate unequal welfare losses both across and within income groups. Policymakers face a trade-off: price subsidies direct more support to households facing larger losses, but create inefficiencies, while transfers are less distortionary but harder to target. We develop and implement a framework to quantify this trade-off using rich panel data on households' energy spending and incomes, alongside price and policy variation from the 2022-23 European Energy Crisis. Absent policy intervention, average household welfare losses would have equalled 6% of income, with some households facing much larger losses. The combination of an energy-price subsidy and universal transfers reduced both the mean and dispersion of losses, but incurred efficiency costs equal to 12% of total relief-package revenue costs. Optimal policy entails a strictly positive price subsidy, though its level is lower when transfers can be targeted using income and prior energy usage.",
       "score": 15,
       "topics": [],
       "ranking_status": "ABDC A* unverified",
