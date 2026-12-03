@@ -1,6 +1,390 @@
 {
-  "updated_at": "2026-12-02T04:12:08.847774+00:00",
+  "updated_at": "2026-12-03T04:30:09.366231+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1111/jofi.70057",
+      "title": "AMERICAN FINANCE ASSOCIATION",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-01",
+      "authors": "",
+      "doi": "https://doi.org/10.1111/jofi.70057",
+      "url": "https://doi.org/10.1111/jofi.70057",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70020",
+      "title": "ANNOUNCEMENTS",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-01",
+      "authors": "",
+      "doi": "https://doi.org/10.1111/jofi.70020",
+      "url": "https://doi.org/10.1111/jofi.70020",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104416",
+      "title": "Market power in small business lending: A two-dimensional bunching approach",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-12-01",
+      "authors": "Natalie Cox, Ernest Liu, Daniel Morrison, Sergio A. Cristovao Nascimento",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104416",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104416",
+      "abstract": "Do government-funded guarantees and interest rate caps primarily benefit borrowers or lenders under imperfect competition? We study how bank concentration impacts the effectiveness of these policy interventions in the small business loan market. Using data from the Small Business Administration's (SBA) Express Loan Program, we estimate a tractable model of bank competition with endogenous interest rates, loan size, and take-up. We introduce a novel methodology that exploits loan \"bunching\" in the two dimensional contract space of loan size and interest rates, utilizing a discontinuity in the SBA's interest rate cap. In concentrated markets, we find that a modest decrease in the cap would increase borrower surplus by up to 1.5%, despite the rationing of some loans. In concentrated markets with a 50% loan guarantee, each government dollar spent raises borrower surplus by $0.64, boosts lender surplus by $0.34, and generates $0.02 of deadweight loss.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104413",
+      "title": "FinTech lending to borrowers with no credit history",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-12-01",
+      "authors": "Laura Chioda, Paul Gertler, Sean Higgins, Paolina C. Medina",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104413",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104413",
+      "abstract": "Despite the promise of FinTech lending to expand credit access to populations without a formal credit history, FinTech lenders primarily lend to applicants with a formal credit history and rely on conventional credit bureau scores as an input to their algorithms. Using data from a large FinTech lender in Mexico, we show that alternative data from digital transactions through a delivery app are effective at predicting creditworthiness for borrowers with no credit history. Using account-by-month level data on revenues and costs, a machine learning model predicting profits generates similar profits as a model predicting default.",
+      "score": 49,
+      "topics": [
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101970",
+      "title": "Alternative Data and Internal Forecasting: Nighttime Satellite Imagery and Management Forecast Errors for International Operations",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-12-01",
+      "authors": "Pu Gu, Lian Fen Lee, Alvis K. Lo",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101970",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101970",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20240137",
+      "title": "Difference-in-Differences with a Continuous Treatment",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
+      "doi": "https://doi.org/10.1257/aer.20240137",
+      "url": "https://doi.org/10.1257/aer.20240137",
+      "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20250446",
+      "title": "The Inflation Accelerator",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Andrés Blanco Blanco, Corina Boar, Callum Jones, Virgiliu Midrigin",
+      "doi": "https://doi.org/10.1257/aer.20250446",
+      "url": "https://doi.org/10.1257/aer.20250446",
+      "abstract": "We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, E32, E43, E52)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20241072",
+      "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Victor Almeida, Carlos Esquivel, Timothy Jerome Kehoe, Juan Pablo Nicolini",
+      "doi": "https://doi.org/10.1257/aer.20241072",
+      "url": "https://doi.org/10.1257/aer.20241072",
+      "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20230586",
+      "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Oyebola Okunogbe",
+      "doi": "https://doi.org/10.1257/aer.20230586",
+      "url": "https://doi.org/10.1257/aer.20230586",
+      "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20240338",
+      "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Alan Olivi, Vincent Sterk, Dajana Xhani",
+      "doi": "https://doi.org/10.1257/aer.20240338",
+      "url": "https://doi.org/10.1257/aer.20240338",
+      "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20240699",
+      "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Wanchang Zhang",
+      "doi": "https://doi.org/10.1257/aer.20240699",
+      "url": "https://doi.org/10.1257/aer.20240699",
+      "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20231366",
+      "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Amitabh Chandra, Maurice Dalton, Douglas O. Staiger",
+      "doi": "https://doi.org/10.1257/aer.20231366",
+      "url": "https://doi.org/10.1257/aer.20231366",
+      "abstract": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20251956",
+      "title": "Predictably Unpredictable Inspections",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Ashvin D. Gandhi, Andrew R. Olenski, Maggie Shi",
+      "doi": "https://doi.org/10.1257/aer.20251956",
+      "url": "https://doi.org/10.1257/aer.20251956",
+      "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20231717",
+      "title": "Patient Costs and Physicians’ Information",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Michael J Dickstein, Jihye Jeon, Eduardo Morales",
+      "doi": "https://doi.org/10.1257/aer.20231717",
+      "url": "https://doi.org/10.1257/aer.20231717",
+      "abstract": "Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20250473",
+      "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Davide Cantoni",
+      "doi": "https://doi.org/10.1257/aer.20250473",
+      "url": "https://doi.org/10.1257/aer.20250473",
+      "abstract": "Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20240168",
+      "title": "Investment, Emissions, and Reliability in Electricity Markets",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Jonathan Elliott",
+      "doi": "https://doi.org/10.1257/aer.20240168",
+      "url": "https://doi.org/10.1257/aer.20240168",
+      "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+      "score": 71,
+      "topics": [
+        "Corporate Finance",
+        "ESG"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1257/aer.20241283",
+      "title": "Disentangling Exploration from Exploitation",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Alessandro Lizzeri, Eran Shmaya, Leeat Yariv",
+      "doi": "https://doi.org/10.1257/aer.20241283",
+      "url": "https://doi.org/10.1257/aer.20241283",
+      "abstract": "Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1086/745133",
+      "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+      "journal": "Journal of Political Economy",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "Tobias Broer, Alexandre N. Kohlhas, Kurt Mitman, Kathrin Schlafmann",
+      "doi": "https://doi.org/10.1086/745133",
+      "url": "https://doi.org/10.1086/745133",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S95323914"
+    },
+    {
+      "id": "https://doi.org/10.1086/744712",
+      "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
+      "journal": "Journal of Political Economy",
+      "discipline": "Economics",
+      "date": "2026-12-01",
+      "authors": "David Card, Ciprian Domnisoru, Seth Sanders, Lowell Taylor, Victoria M. Udalova",
+      "doi": "https://doi.org/10.1086/744712",
+      "url": "https://doi.org/10.1086/744712",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S95323914"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.08816",
+      "title": "Strategic Uncertainty and Probabilistic Sophistication",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-01",
+      "authors": "Masaki Aoyagi, Takehito Masuda, Naoko Nishimura",
+      "doi": "https://doi.org/10.1287/mnsc.2024.08816",
+      "url": "https://doi.org/10.1287/mnsc.2024.08816",
+      "abstract": "This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty. This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis. Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka University Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.08402",
+      "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-01",
+      "authors": "Jiayi Lai, Liang Xu, Xin Fang, Tinglong Dai",
+      "doi": "https://doi.org/10.1287/mnsc.2024.08402",
+      "url": "https://doi.org/10.1287/mnsc.2024.08402",
+      "abstract": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products s",
+      "score": 49,
+      "topics": [
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.03138",
+      "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-01",
+      "authors": "Christina Patterson, Jonathan B. Petkun, William Skimmyhorn",
+      "doi": "https://doi.org/10.1287/mnsc.2025.03138",
+      "url": "https://doi.org/10.1287/mnsc.2025.03138",
+      "abstract": "Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War. Supplemental Material: The online appendix and data files are available at https://doi.org/1",
+      "score": 83,
+      "topics": [
+        "Corporate Finance",
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
     {
       "id": "https://doi.org/10.1111/jofi.70102",
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
@@ -201,6 +585,99 @@
       "source_id": "S38024979"
     },
     {
+      "id": "https://doi.org/10.1111/1475-679x.70100",
+      "title": "Audit Committee Independence and Auditor‐Manager Disputes",
+      "journal": "Journal of Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-30",
+      "authors": "Sandra K. Kronenberger, Sebastian Kronenberger, Minlei Ye",
+      "doi": "https://doi.org/10.1111/1475-679x.70100",
+      "url": "https://doi.org/10.1111/1475-679x.70100",
+      "abstract": "We analyze the role of audit committee (AC) independence in resolving disagreements between management and the auditor regarding financial reporting. Common intuition suggests that the AC must be independent from management to be able to support the auditor against the manager's manipulation attempts. In contrast, we show that some dependence on management can increase shareholder value despite weakening oversight. Dependence can create value through two channels: It can induce higher audit effort in response to increased managerial manipulation and correct ex post inefficiencies in the AC's settling decision. The optimal degree of independence varies with the relative costs of overinvestment and underinvestment. We further show that dependence can affect real activities by increasing managers' incentives to exert productive effort. Our analysis highlights how strategic interactions among the AC, auditor, and manager shape the impact of AC independence on shareholder value.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S111116695"
+    },
+    {
+      "id": "https://doi.org/10.1111/1475-679x.70094",
+      "title": "The Impact of the New Revenue Standard on Accruals Quality: An Analysis of ASC 606 and ASC 340‐40",
+      "journal": "Journal of Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-30",
+      "authors": "贺惠宇",
+      "doi": "https://doi.org/10.1111/1475-679x.70094",
+      "url": "https://doi.org/10.1111/1475-679x.70094",
+      "abstract": "The new revenue standard (ASU 2014‐09, codified in ASC 606 and ASC 340‐40) establishes a comprehensive framework to account for contracts with customers, replacing most existing revenue recognition rules. Using as‐reported data to construct aggregate accruals that are potentially affected by the new revenue standard (i.e., sales‐related accruals), I find that the new revenue standard significantly improves the quality of sales‐related accruals on average, as measured by future cash flow predictability. The improvement comes from both the revenue guidance (ASC 606) and the cost guidance (ASC 340‐40). Within the five‐step framework of ASC 606, each step contributes to the improvement to varying degrees. Further analysis indicates that the improvement persists across firms with different accounting impacts. As corroborative evidence, I find that the new revenue standard enhances revenue‐expense matching and reduces a structurally estimated accrual error. Collectively, the results suggest that the new revenue standard achieves its objective of providing a robust framework for recognizing revenue across transactions and industries.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S111116695"
+    },
+    {
+      "id": "https://doi.org/10.1111/1911-3846.70103",
+      "title": "Private Merger Negotiations and Contemporaneous Tax Legislation",
+      "journal": "Contemporary Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-30",
+      "authors": "Alexander S. Edwards, Shane M. Heitzman, Sandy Klasa, Maximilian Todtenhaupt",
+      "doi": "https://doi.org/10.1111/1911-3846.70103",
+      "url": "https://doi.org/10.1111/1911-3846.70103",
+      "abstract": "This study provides novel evidence on the impact of policy uncertainty on acquisitions using detailed, hand‐collected information on private merger negotiations between targets and competing bidders around US corporate tax reform in 2017. Over a legislative process marked by elevated uncertainty about future tax laws, targets secure upward bid revisions during private negotiations that compensate their shareholders for the expected gain from potential tax laws; the effect is concentrated in deals agreed to before uncertainty about the reform is resolved. Bidders offer these tax‐driven increases in the purchase price within a few days of legislative events and when they face greater pressure to complete the deal. Tax‐driven increases in bid prices during tax reform are larger when the target CEO is involved in deal negotiations, particularly among CEOs with greater incentive alignment.",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S65924262"
+    },
+    {
+      "id": "https://doi.org/10.1111/1911-3846.70105",
+      "title": "Disclosure Uniqueness and Analyst Participation: Evidence From Earnings Conference Calls",
+      "journal": "Contemporary Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-30",
+      "authors": "Kristian D. Allee, Joe López-Vilaró, Caleb Rawson",
+      "doi": "https://doi.org/10.1111/1911-3846.70105",
+      "url": "https://doi.org/10.1111/1911-3846.70105",
+      "abstract": "During an earnings season, components of firm performance can be derived from both the firm's earnings announcement and the disclosures of peer firms reporting in the earnings season. We examine differences in the qualitative disclosure of a firm relative to that of its (earlier‐announcing) industry peers and whether these differences in disclosure are informative to analysts. We find that the manager prepared narrative (MPN) portion of conference calls conforms to peer disclosures when there is greater overlap in analyst coverage with earlier‐announcing peers, but this conformity decreases with the information content of a firm's earnings news. Further, we find that dissimilarity in qualitative MPN disclosure is associated with fewer but more distinctive questions during the question‐and‐answer portion of the earnings call and with more forecast revisions afterward. Takentogether, these results suggest that shared analyst coverage and earnings news influence the uniqueness of firm disclosure, which subsequently impacts how and when analysts process the disclosure. For firm management and analysts, this study provides new insights for both crafting and evaluating disclosure relative to peer firms.",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S65924262"
+    },
+    {
+      "id": "https://doi.org/10.1111/1911-3846.70100",
+      "title": "Financial YouTube Channels and the Capital Markets",
+      "journal": "Contemporary Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-11-30",
+      "authors": "Mark Thomas Bradshaw, Minjae Koo, Meiling Zhao",
+      "doi": "https://doi.org/10.1111/1911-3846.70100",
+      "url": "https://doi.org/10.1111/1911-3846.70100",
+      "abstract": "This paper examines whether content creators who analyze stocks on YouTube (“Financial YouTubers”) affect stock prices and liquidity. We find significant returns and increases in liquidity following video postings, with no evidence of return reversals. Retail trading primarily drives these results. Content analyses of video transcripts align directionally with the observed market reactions. We analyze the multimodal aspects of YouTube by leveraging an emotion AI tool and document that audio and video cues jointly account for 22.4% of the combined predictive contribution for returns. We find stronger market reactions for videos that produce new information, that trigger more user comments—especially by younger viewers—and that are released by Financial YouTubers with financial backgrounds and no channel promotional components. Finally, we find dampened market responses to videos with disclaimers. Overall, our study highlights how Financial YouTubers serve an important role in the capital markets by providing multimodal information to a growing segment of retail and younger investors. Our evidence about variation in the quality of Financial YouTuber recommendations is relevant to retail investors, professional investors, investor relations professionals, and regulators.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S65924262"
+    },
+    {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104406",
       "title": "The rise of anti-activist poison pills",
       "journal": "Journal of Financial Economics",
@@ -256,6 +733,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S65924262"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2023.03394",
+      "title": "Payout Taxes Matter: The Financing R&D Mechanism",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-27",
+      "authors": "James Robert Brown, Gustav Martinsson",
+      "doi": "https://doi.org/10.1287/mnsc.2023.03394",
+      "url": "https://doi.org/10.1287/mnsc.2023.03394",
+      "abstract": "Higher taxes on corporate payouts increase the cost of financing with stock issues. As a result, corporate investments that rely on external equity financing should be particularly sensitive to payout tax rates. A large literature shows that firms rely extensively on stock issues to fund research and development (R&D), suggesting that the financing of R&D is a potentially important microlevel mechanism linking payout taxation with real corporate activity. We document a robust negative association between dividend tax rates and firm R&D investment in a broad sample of developed countries between 2000 and 2019. The negative relation between dividend taxes and R&D is concentrated in equity-dependent firms in high-R&D industries. R&D is more sensitive to dividend tax rates in countries with stock market–based financial systems. Dividend taxes are less important for investment in physical capital than for R&D. Higher dividend taxes are associated with less corporate financing with stock issues, particularly in firms with low internal cash flow. Our study highlights the importance of focusing on equity-dependent activities and firms to evaluate the real consequences of payout taxation. This paper was accepted by Gustavo Manso, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2023.03394 .",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag056",
@@ -1210,6 +1706,23 @@
       "source_id": "S33323087"
     },
     {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104395",
+      "title": "Time-series efficient factors",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-11-19",
+      "authors": "Sina Ehsani, Serhiy Kozak, Juhani T. Linnainmaa",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104395",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104395",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
       "id": "https://doi.org/10.1111/1911-3846.70102",
       "title": "The Impact of Mandatory Audit Firm Rotation on Competitive Pricing Strategies for New Audit Engagements: Evidence From the European Union",
       "journal": "Contemporary Accounting Research",
@@ -1254,7 +1767,7 @@
       "authors": "S. Nageeb Ali, Andreas Kleiner, Kun Zhang",
       "doi": "https://doi.org/10.1093/restud/rdag125",
       "url": "https://doi.org/10.1093/restud/rdag125",
-      "abstract": "We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender's disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if she reveals her type completely because the receiver would then adjust the terms of trade to extract her surplus. Taking this feature as our central departure from the literature, we characterize the entire set of equilibrium payoffs in these disclosure games. We prove an equivalence result: a payoff profile can be approximated by an equilibrium of the disclosure game if and only if it can be achieved through information design. Thus, there exist equilibria in which the sender obtains approximately her commitment payoff.",
+      "abstract": "We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender’s disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if she reveals her type completely because the receiver would then adjust the terms of trade to extract her surplus. Taking this feature as our central departure from the literature, we characterize the entire set of equilibrium payoffs in these disclosure games. We prove an equivalence result: a payoff profile can be approximated by an equilibrium of the disclosure game if and only if it can be achieved through information design. Thus, there exist equilibria in which the sender obtains approximately her commitment payoff.",
       "score": 15,
       "topics": [],
       "ranking_status": "ABDC A* unverified",
@@ -1507,6 +2020,23 @@
       "source_id": "S102949365"
     },
     {
+      "id": "https://doi.org/10.1016/j.aos.2026.101667",
+      "title": "Role conflict, growth mindset, and financial misreporting",
+      "journal": "Accounting, Organizations and Society",
+      "discipline": "Accounting",
+      "date": "2026-11-17",
+      "authors": "Eddy Cardinaels, Oliver Hegers, Anil Kshatriya",
+      "doi": "https://doi.org/10.1016/j.aos.2026.101667",
+      "url": "https://doi.org/10.1016/j.aos.2026.101667",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S198892436"
+    },
+    {
       "id": "https://doi.org/10.1111/1475-679x.70097",
       "title": "Partisan Banks and Creditor Coordination Within Loan Syndicates",
       "journal": "Journal of Accounting Research",
@@ -1600,6 +2130,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.07919",
+      "title": "Advertising by Recruiting Influencers",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-16",
+      "authors": "Maya Jalloul, Vasiliki Kostami",
+      "doi": "https://doi.org/10.1287/mnsc.2024.07919",
+      "url": "https://doi.org/10.1287/mnsc.2024.07919",
+      "abstract": "The rise of social media platforms has enabled customers to rely on influencers and peer reviews to guide their purchasing decisions. As products increasingly focus on experiences, firms are leveraging influencer marketing as a crucial tool. This paper addresses key challenges of influencer marketing by considering different types of influencers and partnership schemes alongside the impact of social learning. We introduce a two-period model wherein, in the initial period, the firm unveils a new product experience of unknown quality alongside an influencer marketing campaign. The campaign relies on two types of influencers that differ in popularity and engagement levels and two partnerships: sponsored advertising and public relations. Customers base their purchasing decisions on their original (heterogeneous) beliefs, influencer-driven information, and reviews from early adopters in the second period. When customers are equally likely to follow any given influencer, the firm should choose a single influencer type and partnership. Consumer reviews complement influencer marketing when products are initially undervalued, increasing the returns to influencer investment. Moreover, within a societal structure characterized by distinct classes, in which followers and influencers often belong to the same class, a mix of influencer types and partnership schemes may become optimal. Our study provides guidance on selecting influencer types, partnership schemes, and social media platforms based on engagement, popularity, audience composition, and platform characteristics. This paper was accepted by Jeanette Song, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07919 .",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag054",
@@ -1931,6 +2480,25 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104396",
+      "title": "Bond funds and credit risk",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-11-13",
+      "authors": "Jaewon Choi, Amil Dasgupta, Ji Yeol Jimmy Oh",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104396",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104396",
+      "abstract": "We show that supply-side effects arising from the bond holdings of open-end mutual funds affect corporate credit risk. In our model, open-end funds are reluctant to roll over bonds with weak prospects, fearing future outflows. This lowers rollover prices, enhancing equityholders’ default incentives, and increases credit risk. Empirically, we find that in firms with weak prospects, fund holding shares increase CDS spreads, and more so when flows are more sensitive to performance. We provide direct evidence for the relevance of the rollover channel, use two quasi-experiments and an instrument to address endogeneity concerns, and rule out reverse causality via reaching-for-yield.",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
       "id": "https://doi.org/10.1287/mnsc.2025.00955",
       "title": "Effortful vs. Opportunistic Consumption of Discretionary Time: How Time-Reporting Decisions Influence Extra-Role Effort",
       "journal": "Management Science",
@@ -1965,6 +2533,46 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.01128",
+      "title": "Deregulation, Market Structure, and the Evolution of U.S. Banking",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-12",
+      "authors": "Emilio Bisetti, Stephen A. Karolyi, Stefan Lewellen",
+      "doi": "https://doi.org/10.1287/mnsc.2025.01128",
+      "url": "https://doi.org/10.1287/mnsc.2025.01128",
+      "abstract": "We construct novel network-based measures of U.S. state-level bank deregulation intensity that allow us to separately identify the effects of deregulation on competition and investment opportunities. In contrast to existing studies, we find that increased competition leads to higher deposit funding costs and a reduction in banks’ net interest margins and profitability. In response, banks shift their business models and persistently increase their risk taking. Our findings resolve conflicting evidence in the literature and support theories in which reductions in bank charter values lead to higher bank risk taking. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01128 .",
+      "score": 54,
+      "topics": [
+        "Corporate Finance",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2023.01626",
+      "title": "Redeploying the Jockeys: The Intermediary Role of Venture Capital in Entrepreneurial Labor Markets",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-12",
+      "authors": "Zhongchen Hu",
+      "doi": "https://doi.org/10.1287/mnsc.2023.01626",
+      "url": "https://doi.org/10.1287/mnsc.2023.01626",
+      "abstract": "This paper explores how venture capitalists (VCs) add value by examining their role as labor market intermediaries. Using novel data, I show that VCs create internal labor markets (ILMs) to facilitate entrepreneurial mobility across their portfolio firms. Survey evidence suggests that VCs leverage private information about founders’ abilities to strategically match talent to portfolio firms, creating value for the recipient companies. Consistent with this mechanism of asymmetric learning, I find that (a) former VC partners continue to influence founder mobility, (b) ILM intensity positively predicts VC fund returns, and (c) the ILM effect is stronger when information asymmetry is greater. This paper was accepted by Lin William Cong, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.01626 .",
+      "score": 54,
+      "topics": [
+        "Corporate Finance",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
     },
     {
       "id": "https://doi.org/10.1111/1475-679x.70096",
@@ -2268,6 +2876,26 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.1287/mnsc.2024.05007",
+      "title": "Recommender Systems Under Privacy Protection",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-11-10",
+      "authors": "Can Küçükgül, Özalp Özer, Shouqiang Wang",
+      "doi": "https://doi.org/10.1287/mnsc.2024.05007",
+      "url": "https://doi.org/10.1287/mnsc.2024.05007",
+      "abstract": "We examine how a profit-driven platform designs its recommender policies under varying privacy protection regimes. We demonstrate a functional equivalence between opt-out protection and unprotected privacy. Notably, granting consumers the autonomy to misrepresent personal data can compel the platform to distort recommendations, inadvertently harming both parties. When recommendations are purely informative, such privacy controls can deter personalization entirely. However, when recommendations also serve an allocative role—controlling product access—algorithmic discrimination may emerge, restricting the disadvantaged minority from valuable opportunities. These findings remain robust even with endogenous profit margins. This paper was accepted by Omar Besbes, revenue management and market analytics. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05007 .",
+      "score": 71,
+      "topics": [
+        "Cyber Risk",
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
       "id": "https://doi.org/10.1111/jofi.70096",
       "title": "Presidential Address: Human Finance: Incorporating Insights from the Life Sciences",
       "journal": "The Journal of Finance",
@@ -2451,6 +3079,26 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.1093/rof/rfag053",
+      "title": "Large Funds and Corporate Bond Market Fragility",
+      "journal": "Review of Finance",
+      "discipline": "Finance",
+      "date": "2026-11-06",
+      "authors": "Yong Chen, Mengqiao Du, Sun Zheng",
+      "doi": "https://doi.org/10.1093/rof/rfag053",
+      "url": "https://doi.org/10.1093/rof/rfag053",
+      "abstract": "The corporate bond fund industry is characterized by a high concentration of capital, with a substantial portion of assets managed by large funds. We examine the relation between large-fund trading exposure and corporate bond volatility across market conditions. Using a comprehensive sample of U.S. bond funds and corporate bonds, we show that bond return volatility decreases (increases) with trading fund size when market liquidity is high (low). Exploring the underlying mechanisms, we find that large funds are more likely to reach for yield by holding illiquid bonds. Further analysis suggests that while large funds supply liquidity during normal times, their liquidity-supplying activity weakens during market stress. Finally, large funds tend to sell illiquid bonds when facing investor outflows during illiquid markets. Overall, our findings reveal an important yet subtle relation between fund size and bond market fragility, akin to a “dam effect.” JEL Classification: G10, G12, G23",
+      "score": 83,
+      "topics": [
+        "Corporate Finance",
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S131117787"
+    },
+    {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104398",
       "title": "Shadow banks on the rise: Evidence across market segments",
       "journal": "Journal of Financial Economics",
@@ -2523,6 +3171,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S38024979"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104405",
+      "title": "Financial constraints and the transmission of monetary policy: Evidence from relaxation of collateral constraints",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-11-05",
+      "authors": "Nishant Vats",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104405",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104405",
+      "abstract": "How do financial constraints affect the transmission of monetary policy? I examine this question using the staggered enactment of anti-recharacterization legislation as a source of exogenous variation in creditor rights that loosens firm-financial constraints. A 25 basis-point expansionary monetary policy shock results in a 2 percentage-point higher investment growth among treated (unconstrained) firms. Using a Heterogeneous-Firm-New-Keynesian model, I estimate that the law relaxed firm collateral constraint by 16%. The model highlights the mechanism that the relaxation of collateral constraint flattens the firm marginal cost curve, which amplifies responses to shifts in the marginal benefit curve due to monetary policy shocks.",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70098",
@@ -2685,7 +3352,7 @@
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag051",
-      "title": "Local Returns and Beliefs about the Stock Market",
+      "title": "Local returns and beliefs about the stock market",
       "journal": "Review of Finance",
       "discipline": "Finance",
       "date": "2026-11-02",
@@ -2699,6 +3366,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S131117787"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70097",
+      "title": "Unintended Consequences of Holding Dollar Assets",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-11-02",
+      "authors": "Robert Czech, Shiyang Huang, Dong Lou, Tianyu Wang",
+      "doi": "https://doi.org/10.1111/jofi.70097",
+      "url": "https://doi.org/10.1111/jofi.70097",
+      "abstract": "We propose and examine a novel mechanism whereby holdings of dollar assets by foreign institutions can have a large, unexpected impact on foreign Treasury yields in crisis periods. Non‐U.S. institutions hold substantial dollar assets and hedge dollar exposures by selling dollars forward. In crisis periods, the dollar appreciates against other currencies. To meet margin calls on foreign exchange (FX) hedging positions, traditionally passive institutions liquidate domestic safe assets to raise cash. We show that during the recent COVID crisis, U.K. institutions with substantial dollar holdings and FX hedging positions sold large amounts of gilts, contributing significantly to the observed gilt yield spike.",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
     },
     {
       "id": "https://doi.org/10.2308/tar-2023-0304",
@@ -2882,6 +3568,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S62142384"
+    },
+    {
+      "id": "https://doi.org/10.2308/tar-2024-0799",
+      "title": "Rational Information Acquisition Screens",
+      "journal": "The Accounting Review",
+      "discipline": "Accounting",
+      "date": "2026-11-01",
+      "authors": "Paul E. Fischer, Mirko Stanislav Heinle, Jung Min Kim, Christina Zhu",
+      "doi": "https://doi.org/10.2308/tar-2024-0799",
+      "url": "https://doi.org/10.2308/tar-2024-0799",
+      "abstract": "We develop and empirically test a model of information acquisition in capital markets. In the model, investors are uncertain about the returns to acquiring private information before they acquire it. This results in a novel reason for why past price movements affect future capital market outcomes: investors use public information, including past prices, as a screen to estimate the returns to acquiring private information and efficiently allocate their limited information-processing capacity across firms. The model predicts that larger unexplained price movements lead to more private information acquisition, higher future price volatility, and higher future expected trading volume. Using fine-grained data measuring information acquisition on EDGAR and Bloomberg, we provide empirical evidence in support of the model’s predictions. Data Availability: All data are available from the sources cited in the text. JEL Classifications: D83; G12; G14; M41.",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S160506855"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70099",
@@ -3685,6 +4390,43 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.1287/mnsc.2025.04854",
+      "title": "The Equity Market Implications of the Retail Investment Boom",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-10-26",
+      "authors": "Philippe van der Beck, Cameron Cohen, Coralie Jaunin",
+      "doi": "https://doi.org/10.1287/mnsc.2025.04854",
+      "url": "https://doi.org/10.1287/mnsc.2025.04854",
+      "abstract": "We quantify the equilibrium impact of retail traders on the U.S. equity market within a structural model of asset demand. Estimating investor-specific demand curves, we find that Robinhood traders are fundamentally distinct from all other investors, including other households: their demand is the most elastic and tilts most strongly toward volatile and microcap stocks. Each dollar invested through Robinhood generates more than five dollars in aggregate equity repricing, exceeding hedge funds, other households, and all other investor types. We decompose the cross-sectional variation in stock returns during Robinhood’s growth surge in 2020 into investor-specific components and find that shifts in Robinhood traders’ latent demand drove 11% of small-cap return volatility despite their negligible aggregate wealth share. To explain these demand shifts, we show that Robinhood traders are the only investor group whose latent demand is well explained by attention proxies: their demand exhibits a V-shaped response to past returns and rises sharply with trading volume. Our findings suggest that the growth of retail trading platforms represents a fundamental shift in the composition of equity demand with equilibrium consequences disproportionate to retail investors’ share of aggregate wealth. This paper was accepted by Lukas Schmid, finance. Funding: P. van der Beck acknowledges financial support from the Swiss National Science Foundation. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.04854 .",
+      "score": 71,
+      "topics": [
+        "Corporate Finance",
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.02928",
+      "title": "Corporate Pension Risk-Taking in a Low Interest Rate Environment",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-10-26",
+      "authors": "Vasso P. Ioannidou, Roberto Pinto, Zexi Wang",
+      "doi": "https://doi.org/10.1287/mnsc.2025.02928",
+      "url": "https://doi.org/10.1287/mnsc.2025.02928",
+      "abstract": "We examine how funding deficit pressures shape the risk-taking of U.S. corporate defined-benefit pension plans and how targeted regulatory relief can mitigate these incentives. Using the 2012 Moving Ahead for Progress in the 21st Century Act reform, which temporarily eased funding pressure by revising discount rate calculations, we show that plans receiving greater relief significantly reduced their equity allocations and shifted toward safer assets. This derisking was most pronounced among active plans and those sponsored by more financially constrained firms. Our findings demonstrate that targeted regulatory relief can curb risk-taking incentives even without altering underlying economic conditions or financial reporting standards and shed light on the likely (and unlikely) frictions driving such behavior. This paper was accepted by Bo Becker, finance. Funding: R. Pinto acknowledges financial support from the Lancaster University Management School Pump Prime Program. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02928 .",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
       "id": "https://doi.org/10.1111/1911-3846.70096",
       "title": "Measurement Error, Manipulation, and the Value of Short‐Term Performance in Job Retention",
       "journal": "Contemporary Accounting Research",
@@ -4222,6 +4964,23 @@
       "source_id": "S102949365"
     },
     {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104387",
+      "title": "Political Voice and (Mortgage) Market Participation: Evidence from the dilution of Voting Rights Act",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-10-19",
+      "authors": "Seongjin Park, Arkodipta Sarkar, Nishant Vats",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104387",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104387",
+      "abstract": "Using US Supreme Court’s narrow-decision on Shelby v. Holder as a shock that diluted voting rights of Black Americans in covered counties, we document the relationship between political voice and economic decision-making. We show fewer Black Americans buy homes after their de-facto disenfranchisement, reflected through lower mortgage applications. Among those who apply for mortgages, there is a flight to Black lenders. Leveraging individual-level survey data, we show confidence in government and financial institutions plays a significant role in driving these effects. Our findings demonstrate that the effects of disenfranchisement extend beyond the ballot box to fundamental economic decisions like homeownership.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
       "id": "https://doi.org/10.1016/j.aos.2026.101662",
       "title": "Combining management control practices for organizational learning: A situational strength perspective",
       "journal": "Accounting, Organizations and Society",
@@ -4405,7 +5164,7 @@
       "journal": "The Journal of Finance",
       "discipline": "Finance",
       "date": "2026-10-14",
-      "authors": "MICHELE BISCEGLIA, Alessio Piccolo, Jan Schneemeier",
+      "authors": "Michele Bisceglia, Alessio Piccolo, Jan Schneemeier",
       "doi": "https://doi.org/10.1111/jofi.70082",
       "url": "https://doi.org/10.1111/jofi.70082",
       "abstract": "We develop a model to study the efficiency of socially responsible investing (SRI) as a mechanism to control firms' externalities. When SRI is not too popular, responsible investors favor strategies that lead to a concentration of SRI in a subset of firms in the economy. This concentration can mitigate coordination issues in adopting green technologies, but it can also crowd out the green investments of excluded firms and increase the price of green products. In equilibrium, responsible investors continue to favor concentration even as SRI becomes more popular, and concentrate the most when concentration is least desirable.",
@@ -5160,6 +5919,23 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.2308/tar-2024-0095",
+      "title": "A New Wave of Talent: Big 4 Response to New Partner Qualification Requirements in China",
+      "journal": "The Accounting Review",
+      "discipline": "Accounting",
+      "date": "2026-10-09",
+      "authors": "Pietro A. Bianchi, Lin Liao, Miguel Minutti‐Meza, Yini Wang",
+      "doi": "https://doi.org/10.2308/tar-2024-0095",
+      "url": "https://doi.org/10.2308/tar-2024-0095",
+      "abstract": "We examine how the Big 4 responded to evolving partner qualification requirements in China. By 2017, at least 80 percent of the Big 4 partners were required to hold CICPA qualifications, a requirement that did not apply to local firms. Using data from a 14-year window around the reform, we document that the Big 4 expanded their partnership and primarily complied through internal promotion of locally licensed auditors, often into junior signing roles and serving new clients. Our analyses of audit outcomes yield mixed and time-varying evidence: although we observe relative increases in restatements in selected periods, the triangulated evidence does not suggest a pervasive deterioration in audit quality. However, we find a decline in the Big 4’s market share and audit fee premium. Overall, our findings shed light on how regulatory interventions targeting auditor qualifications reshape audit firms and market competition. Data Availability: Data are available from the public sources cited in the text. JEL Classifications: M4; M40; M41; M42; M49.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S160506855"
+    },
+    {
       "id": "https://doi.org/10.1111/jofi.70080",
       "title": "Feedback and Contagion through Distressed Competition",
       "journal": "The Journal of Finance",
@@ -5336,6 +6112,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S38024979"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70084",
+      "title": "The Financial Premium",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-10-08",
+      "authors": "Jens Dick‐Nielsen, Peter Feldhütter, David Lando",
+      "doi": "https://doi.org/10.1111/jofi.70084",
+      "url": "https://doi.org/10.1111/jofi.70084",
+      "abstract": "We show that bonds issued by financial firms have higher spreads than bonds issued by industrial firms with the same rating and maturity, a difference that we refer to as the financial premium. Over the period 1987 to 2020, in the United States, this premium is 43 basis points on average, with the premium higher for lower ratings, higher during financial crises, and increasing in bond beta. We derive a model that explains the financial premium: banks hold diversified portfolios of nonfinancial debt, and bank debt therefore reflects more systematic risk than nonfinancial debt.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70090",
@@ -5521,6 +6316,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1093/restud/rdag111",
+      "title": "The Marginal Propensity to Hire",
+      "journal": "The Review of Economic Studies",
+      "discipline": "Economics",
+      "date": "2026-10-06",
+      "authors": "Davide Melcangi",
+      "doi": "https://doi.org/10.1093/restud/rdag111",
+      "url": "https://doi.org/10.1093/restud/rdag111",
+      "abstract": "When financial constraints bind, firms adjust employment in response to cash flow shocks. A 2010 revaluation of business rates, a U.K. tax levied on business-occupied properties, implied that similar firms, occupying similar properties in narrow geographical locations, experienced different tax changes. I find that, on average, for every £1 of additional cash flow triggered by the tax change, thirty-nine pence were spent on employment, with small and leveraged firms responding the most. I use these findings to discipline a general-equilibrium model with firm heterogeneity and financial frictions and quantitatively determine the aggregate effects of a fiscal transfer to firms.",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S88935262"
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag045",
@@ -6414,6 +7228,23 @@
       "source_id": "S46763546"
     },
     {
+      "id": "https://doi.org/10.1257/aer.20231368",
+      "title": "Racial Promotion Gaps",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-10-01",
+      "authors": "Deepak Hegde, Alexander P. Ljungqvist, Manav Raj",
+      "doi": "https://doi.org/10.1257/aer.20231368",
+      "url": "https://doi.org/10.1257/aer.20231368",
+      "abstract": "We study racial disparities in promotions in a setting in which promotions are formulaic: the US patent office. Using detailed administrative data that allow us to observe who is eligible for promotion when, we document that Black patent examiners experience delays in promotions they are entitled to, slowing their climb to the top of the career ladder by a year and reducing career earnings by 2.5 percent. Institutional features rule out statistical discrimination with accurate priors. Slow promotions even under Black supervisors argue against taste-based animus. Instead, the patterns fit models of belief-based discrimination. (JEL J15, J41, J71, M12, M51, O34)",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
       "id": "https://doi.org/10.1111/jofi.70091",
       "title": "Supranational Banking Supervision, Credit Supply, and Risk‐Taking: European Evidence from Multi‐Country Credit Registers",
       "journal": "The Journal of Finance",
@@ -6590,6 +7421,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70087",
+      "title": "Mind the App: Mobile Access to Financial Information and Consumer Behavior",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-09-30",
+      "authors": "Yaron Levi, Shlomo Benartzi",
+      "doi": "https://doi.org/10.1111/jofi.70087",
+      "url": "https://doi.org/10.1111/jofi.70087",
+      "abstract": "We study whether easier monitoring of personal finances affects consumer spending. We use transaction data from an account aggregation company to study consumers who installed the mobile app after using the same service on a personal computer for several months. We utilize the staggered release of the apps on different devices (iPhone, iPad, and Android) to identify a causal effect conditional on adoption of the mobile app. Consumers decrease their discretionary spending following the installation of the mobile app. The decrease is larger during evening hours and among individuals with lower proxies of self‐control, patterns consistent with a monitoring/self‐regulation channel and with benchmark models of costly self‐control.",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70094",
@@ -6863,6 +7713,25 @@
       "source_id": "S203860005"
     },
     {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104378",
+      "title": "What can macro-active bond funds tell us about monetary policy change?",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-09-26",
+      "authors": "Claire Yurong Hong, Jun Pan, Shiwen Tian",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104378",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104378",
+      "abstract": "",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
       "id": "https://doi.org/10.1093/qje/qjag046",
       "title": "How Does Wage Inequality Affect the Labor Movement?",
       "journal": "The Quarterly Journal of Economics",
@@ -6982,6 +7851,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S102949365"
+    },
+    {
+      "id": "https://doi.org/10.1017/s0022109026103202",
+      "title": "Political Connections, Financial Constraints, and Corporate Taxation",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "discipline": "Finance",
+      "date": "2026-09-24",
+      "authors": "那可, Terry J. Shevlin, Youan Wang, Zigan Wang",
+      "doi": "https://doi.org/10.1017/s0022109026103202",
+      "url": "https://doi.org/10.1017/s0022109026103202",
+      "abstract": "We find that the effect of political connections on tax planning depends on firms’ financial conditions. After increased political connections, financially unconstrained firms increase tax planning and spending on tax services, as documented in prior studies, whereas constrained firms decrease tax planning and spending on tax services. Moreover, decreases in tax planning are only present for constrained firms that obtain new bank loans and public debt and when the connected politicians serve on banking-related committees. Our results suggest that by facilitating access to external financing, political connections reduce financially constrained firms’ use of tax planning as an internal financing tool.",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S193228710"
     },
     {
       "id": "https://doi.org/10.1287/mnsc.2025.01449",
@@ -7854,6 +8742,25 @@
       "source_id": "S206124708"
     },
     {
+      "id": "https://doi.org/10.1093/restud/rdag105",
+      "title": "Machine Learning for Dynamic Incentive Problems",
+      "journal": "The Review of Economic Studies",
+      "discipline": "Economics",
+      "date": "2026-09-15",
+      "authors": "Philipp Renner, Simon Scheidegger",
+      "doi": "https://doi.org/10.1093/restud/rdag105",
+      "url": "https://doi.org/10.1093/restud/rdag105",
+      "abstract": "We present a flexible and scalable computational framework integrating machine learning and optimization theory to solve dynamic adverse selection models with persistent private information and many types. Our approach reformulates the model into a numerically tractable structure that bypasses set-valued dynamic programming; we formally prove that, under verifiable conditions, this relaxation yields the solution to the original problem. The recast problem is solved via a parallelized value function iteration algorithm, where high-dimensional, nonlinear functions are approximated using Gaussian process regression combined with Bayesian active learning. We apply our framework to two previously intractable models: one with persistent hidden information involving up to ten types and another incorporating multiple persistent types and overreporting. Validation against known solutions and rigorous credibility measures confirms accuracy. Allowing overreporting significantly alters long-run contract outcomes, concentrating consumption away from extremes and smoothing utility promises over time.",
+      "score": 49,
+      "topics": [
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S88935262"
+    },
+    {
       "id": "https://doi.org/10.5465/amr.2026.0703",
       "title": "Out with the Old, in with the New? A Response to “How AI Reshapes Multimodal Theorization”",
       "journal": "Academy of Management Review",
@@ -8012,6 +8919,23 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S88935262"
+    },
+    {
+      "id": "https://doi.org/10.1086/744049",
+      "title": "Equilibrium in the Market for Public School Teachers: District Wage Strategies and Teacher Comparative Advantage",
+      "journal": "Journal of Political Economy",
+      "discipline": "Economics",
+      "date": "2026-09-11",
+      "authors": "Barbara Biasi, Chao Fu, John Stromme",
+      "doi": "https://doi.org/10.1086/744049",
+      "url": "https://doi.org/10.1086/744049",
+      "abstract": "We study the equity-efficiency implication of giving school districts control over teacher pay using an equilibrium model of the market for public-school teachers. Teachers differ in their comparative advantages in teaching low- or high-achieving students. School districts, which serve different student bodies, use both wage and hiring strategies to compete for their preferred teachers. We estimate the model using data from Wisconsin, where districts gained control over teacher pay in 2011. We find that, all else equal, giving districts control over teacher pay would lead to more efficient teacher-district sorting but larger educational inequality. Teacher bonus programs that incentivize comparative advantage-based sorting, combined with bonus rates favoring districts with more low-achieving students, could improve both efficiency and equity. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S95323914"
     },
     {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104354",
@@ -8545,6 +9469,26 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S38024979"
+    },
+    {
+      "id": "https://doi.org/10.1093/rof/rfag034",
+      "title": "Spend or invest? Analyzing MPC heterogeneity across three stimulus waves",
+      "journal": "Review of Finance",
+      "discipline": "Finance",
+      "date": "2026-09-03",
+      "authors": "Jan Toczynski",
+      "doi": "https://doi.org/10.1093/rof/rfag034",
+      "url": "https://doi.org/10.1093/rof/rfag034",
+      "abstract": "Using transaction data from a US account aggregator, I study how household balance-sheet conditions drive within-person variation in marginal propensities to consume, repay debt, and invest across three rounds of pandemic stimulus. Using a machine learning imputation estimator, I measure the sensitivity of responses to time-varying financial circumstances. Spending responses fall as liquid assets increase, while debt repayments crowd out consumption only for those with binding borrowing limits. Transfers also encourage retail investment in stocks and cryptocurrencies at both intensive and extensive margins. The findings show how liquidity constraints and debt overhang influence the allocation of transfers across spending, deleveraging, and financial assets.",
+      "score": 83,
+      "topics": [
+        "Corporate Finance",
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S131117787"
     },
     {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104356",
@@ -9612,6 +10556,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S38024979"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70078",
+      "title": "The Market for ESG Ratings",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-08-25",
+      "authors": "Ehsan Azarmsa, Joel David Shapiro",
+      "doi": "https://doi.org/10.1111/jofi.70078",
+      "url": "https://doi.org/10.1111/jofi.70078",
+      "abstract": "We present a model of competition between environmental, social, and governance (ESG) raters who acquire information about multiple unrelated categories and sell ratings. Raters specializing in different categories maximize the amount of information transmitted and surplus, and can be an equilibrium outcome. When investors place a high value on ESG performance across multiple categories, the unique equilibrium is for the raters to generalize—splitting their effort among the categories, resulting in less informative ratings. Greenwashing by firms can make generalization the only equilibrium. We also demonstrate that specialization maximizes ratings disagreement, and thus empirical measures of disagreement may be poor measures of surplus.",
+      "score": 49,
+      "topics": [
+        "ESG"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
     },
     {
       "id": "https://doi.org/10.1093/restud/rdag095",
