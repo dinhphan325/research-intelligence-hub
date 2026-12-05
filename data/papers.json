@@ -1,6 +1,99 @@
 {
-  "updated_at": "2026-12-04T03:38:31.213595+00:00",
+  "updated_at": "2026-12-05T02:54:36.378035+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1111/jofi.70105",
+      "title": "Making Money",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-03",
+      "authors": "Gary Gorton, Chase P. Ross, Sharon Y. Ross",
+      "doi": "https://doi.org/10.1111/jofi.70105",
+      "url": "https://doi.org/10.1111/jofi.70105",
+      "abstract": "It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
+    },
+    {
+      "id": "https://doi.org/10.1111/jofi.70104",
+      "title": "Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-03",
+      "authors": "Martin Oehmke, Marcus M. Opp",
+      "doi": "https://doi.org/10.1111/jofi.70104",
+      "url": "https://doi.org/10.1111/jofi.70104",
+      "abstract": "We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model can be applied in any setting in which a capital regulator considers both credit risk and credit allocation.",
+      "score": 88,
+      "topics": [
+        "Corporate Finance",
+        "ESG",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
+    },
+    {
+      "id": "https://doi.org/10.1093/rof/rfag057",
+      "title": "A Model of Monetary Singleness",
+      "journal": "Review of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-03",
+      "authors": "Benjamin Hemingway",
+      "doi": "https://doi.org/10.1093/rof/rfag057",
+      "url": "https://doi.org/10.1093/rof/rfag057",
+      "abstract": "New forms of private digital money raise questions about monetary singleness, whereby different forms of money are valued at par and can be used regardless of issuer. This paper develops a three-period banking model in which issuers choose their liabilities’ repayment baskets and transferability. The model shows that par valuation is neither necessary nor sufficient for efficient investment. Even within a common nominal currency, differences between repayment promises and issuer resources create settlement burdens that constrain investment as they increase, leading to transfer fees and eventually preventing payments using another issuer’s liabilities. Coordination on a shared unit of account extends exchange without fees but can leave investment constrained when the shared repayment basket is poorly aligned with issuer resources. Central bank reserves can support efficient exchange without fees, while cash provides an alternative public settlement channel that preserves opportunities for trade.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S131117787"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.aos.2026.101678",
+      "title": "Categorical attachment: Uses and consequences of industry categorisation in capital market actors’ valuation practices",
+      "journal": "Accounting, Organizations and Society",
+      "discipline": "Accounting",
+      "date": "2026-12-03",
+      "authors": "Carl Henning Christner, Anja Hjelström, Tomas Hjelström, Ebba Sjögren",
+      "doi": "https://doi.org/10.1016/j.aos.2026.101678",
+      "url": "https://doi.org/10.1016/j.aos.2026.101678",
+      "abstract": "It is well-known that the categorisation of listed companies by industry acts as an important valuation device in equity analysts' and fund managers' valuation practices. Yet, less is known about how these capital market actors work with such categorisations. In this paper, we draw on a longitudinal case study of analysts' and fund managers' efforts to assess a newly listed ‘hybrid’ organisation, which did not neatly fit into a single distinct industry category, to explore the uses and consequences of industry categorisation in capital market actors' work. We show that categorisation is not merely a technical tool for comparative evaluation but a socially embedded device that supports both capital market actors' evaluation practices and their professional positioning. Further, while prior literature treats industry categories as given, we foreground the categorical work undertaken by capital market actors to uphold categorisations, even when faced with evaluative difficulties and legitimate alternative valuation devices. We introduce the concept of categorical attachment to capture how categorisation persists as a valuation device because it performs across folded valuation processes, wherein actors are both evaluators and evaluated. We further identify three forms of categorical work – refitting, denial, and attempted realignment – that enact categorical attachment. Finally, we explore how this categorical attachment has implications for both market behaviour and price volatility.",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S198892436"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.02581",
+      "title": "Central Bank Digital Currency and Banking Choices",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-03",
+      "authors": "Jiaqi Li, Andrew Usher, Yu Zhu",
+      "doi": "https://doi.org/10.1287/mnsc.2025.02581",
+      "url": "https://doi.org/10.1287/mnsc.2025.02581",
+      "abstract": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare. This paper was accepted by Will Cong, finance. Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
     {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104414",
       "title": "Corporate bond flipping",
@@ -473,6 +566,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.2308/tar-2026-0082",
+      "title": "Can Enhanced Risk Information Increase Misconduct? Evidence from Mandated Enterprise Risk Assessments",
+      "journal": "The Accounting Review",
+      "discipline": "Accounting",
+      "date": "2026-12-01",
+      "authors": "Robert Hills, Paul Hribar, Trent J. Krupa",
+      "doi": "https://doi.org/10.2308/tar-2026-0082",
+      "url": "https://doi.org/10.2308/tar-2026-0082",
+      "abstract": "We examine whether regulatory mandates intended to improve managerial risk assessments can paradoxically increase corporate misconduct. We exploit the staggered adoption of Own Risk and Solvency Assessment (ORSA) mandates in the U.S. insurance industry, which require managers to systematically identify, assess, and integrate firm-wide risks into operational decisions. Following implementation, insurers increase the aggressiveness of their underwriting and claims practices, resulting in a roughly 11 percent increase in the frequency of insurance violations. Cross-sectional analyses are consistent with improvements in managers’ information environments revealing that the indirect risks of misconduct (e.g., reputation, political costs) are lower than previously assumed, removing the deterrent effect of uncertainty. Additional tests mitigate concerns that results are driven by enhanced regulatory monitoring or reallocation of managers’ attention and resources toward compliance with ORSA. Our findings indicate an unintended spillover resulting in real costs for stakeholders intended to benefit from regulation. Data Availability: Data used in this study are available from public sources identified in the paper. JEL Classifications: D81; G22; G38.",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S160506855"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70102",
