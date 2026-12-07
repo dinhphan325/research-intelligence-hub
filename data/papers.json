@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:50:28.537620+00:00",
+  "updated_at": "2026-12-07T02:56:31.402270+00:00",
   "papers": [
     {
       "id": "https://doi.org/10.1111/jofi.70107",
@@ -48,13 +48,33 @@
       "authors": "Galina Goncharenko, Sami Adwan, Siwen Liu",
       "doi": "https://doi.org/10.1016/j.aos.2026.101677",
       "url": "https://doi.org/10.1016/j.aos.2026.101677",
-      "abstract": "",
+      "abstract": "Calls for greater transparency regarding working conditions and employee experiences continue to grow, yet corporate disclosures rarely capture the complexity of working life. Often invisible within organizational narratives, employees voice their experiences on social media, creating alternative accounts of the workplace. Drawing on Butler's notions of performativity and vulnerability and Bakhtin's philosophy of self-accounting, we conceptualize employee voice as a reflective act of self-accounting. We deploy a mixed-method textual analysis comprised of machine learning sentiment analysis, Latent Dirichlet Allocation (LDA) topic modeling and qualitative discourse analysis to examine over 200,000 employee reviews on the platform Glassdoor UK. Our findings show that employee discourse is balanced in sentiment and contextually nuanced. We identify three Selves emerging from employees' accounts: situated, performative and vulnerable. The Situated Self reflects on being constrained by working environment. The Performative Self strives for recognition yet encounters barriers that make progression contingent on visibility and alignment with corporate expectations. The Vulnerable Self exposes feelings of exhaustion associated with performance pressures that valorize (over)achievement, alongside anxieties of job instability, financial insecurity and continuous change. Our study advances the social dimension of corporate sustainability research by demonstrating how employees' self-accounts reveal the embodied and affective consequences of organizational norms. It shows how subjectivity is shaped through situated constraints, performative demands and vulnerability, while the act of voicing these narratives constitutes quiet resistance to dominant corporate discourse. These narrat",
+      "score": 71,
+      "topics": [
+        "ESG",
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S198892436"
+    },
+    {
+      "id": "https://doi.org/10.1111/1475-679x.70101",
+      "title": "Incentive Effects of Performance Targets: Evidence from the Field",
+      "journal": "Journal of Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-12-04",
+      "authors": "Martin Artz, Jens Böke, Martin Holzhacker, Michal Matějka",
+      "doi": "https://doi.org/10.1111/1475-679x.70101",
+      "url": "https://doi.org/10.1111/1475-679x.70101",
+      "abstract": "Economic theory predicts that the strength of target‐based incentives depends on recent performance and therefore varies within an evaluation period. Our study provides some of the first empirical evidence on this within‐period variation in the incentive effects of targets. Specifically, we use field data on the performance of retail store employees evaluated relative to monthly targets. We exploit exogenous changes in target difficulty due to abnormal weather to show that challenging but achievable targets increase daily sales and that this incentive effect gets stronger as the month unfolds. However, the likelihood that targets remain challenging but achievable gets smaller as the end of the month approaches, and, in combination, these two forces imply that average target‐based incentives are relatively weak both at the beginning and at the end of each period.",
       "score": 15,
       "topics": [],
       "ranking_status": "ABDC A* unverified",
       "ranking_edition": null,
       "source": "OpenAlex",
-      "source_id": "S198892436"
+      "source_id": "S111116695"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70105",
@@ -4610,6 +4630,25 @@
       "source_id": "S38024979"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101957",
+      "title": "Diversification versus consumption motives for early exercise of employee stock options",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-27",
+      "authors": "Kevin James Murphy, Marshall D. Vance",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101957",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101957",
+      "abstract": "",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104399",
       "title": "The effect of prime brokers’ balance sheet constraints on hedge fund performance: Evidence from the GSIB surcharge",
       "journal": "Journal of Financial Economics",
@@ -5133,6 +5172,23 @@
       "source_id": "S38024979"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101956",
+      "title": "Unaffiliated component auditors and audit fee models: The case of lowballing",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-21",
+      "authors": "Angela Pettinicchio, Peter F. Pope, Alessandra Scimeca",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101956",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101956",
+      "abstract": "Disclosure rules in many countries require public companies to report fees paid to the principal audit firm and its affiliates, but not to unaffiliated component auditors (UCAs). Reported fees thus depend on component auditor affiliation. We show that UCA involvement is significant in many countries. Using Italian private companies’ public filings, we find that UCA involvement is a statistically and economically significant source of bias in audit fee models. This bias is particularly relevant around principal auditor changes, when some subsidiaries temporarily retain UCAs before switching to auditors affiliated with the new principal auditor. The exclusion of fees paid to temporary UCAs explains the initial-year audit fee discount (lowballing) previously documented, which disappears once these omitted fees are accounted for. Our results suggest that lowballing reflects measurement bias rather than systematic strategic pricing. Because UCAs are common internationally and disclosure rules similarly exclude these fees, this bias extends beyond Italy.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1086/744577",
       "title": "Welfare and the Act of Choosing",
       "journal": "Journal of Political Economy",
@@ -5381,6 +5437,23 @@
       "source_id": "S38024979"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101954",
+      "title": "The good idea dilemma",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-16",
+      "authors": "Eti Einhorn, Nisan Langberg, Tsahi Versano",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101954",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101954",
+      "abstract": "Once a good idea comes to mind, it is hard to avoid wondering why no one else has already taken advantage of it. Is it because the idea is not as good as it initially appears? This concern gives rise to a dilemma over whether to pursue the idea or abandon it despite its apparent promise, a dilemma we call “the good idea dilemma”. Paradoxically, the more compelling an idea appears, the more puzzling it becomes that others have not exploited it, thereby deepening the dilemma. We study this dilemma in a continuous-time game with multiple players, analyzing idea adoption dynamics and their economic implications. The dilemma yields both under-implementation of good ideas and over-implementation of bad ideas. Its adverse consequences equally affect trivial ideas that arise frequently and creative ideas that rarely do, but intensify for ideas accessible to larger audiences or with riskier outcomes, even under risk neutrality.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1086/744504",
       "title": "Closing Ranks: Organized Labor and Immigration",
       "journal": "Journal of Political Economy",
@@ -5538,6 +5611,42 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101955",
+      "title": "Video-based deception detection and financial fraud",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-14",
+      "authors": "Binglei Duan, Danqi Hu, Hai Lu",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101955",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101955",
+      "abstract": "ABSTRACT Based on a comprehensive visual deception score constructed from China’s mandatorily disclosed IPO roadshow videos using computer vision and machine learning, we find that visual cues embedded in these videos predict IPO financial fraud. The predictive power is incremental to financial, textual, and audio indicators. Further analyses show that these cues are well grounded in psychology research and focusing on the psychology-based deception-cue-area features improves fraud predicting performance. Furthermore, decomposing each video into five topics, we find that only the deception score of the topic on financial performance is positively associated with financial fraud. We further show that insiders of firms with higher visual deception scores are more likely to sell shares shortly after lock-up periods expire, and these firms experience significantly lower subsequent stock returns. Our study demonstrates the feasibility and potential value of using video information for fraud detection in accounting and finance.",
+      "score": 49,
+      "topics": [
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101949",
+      "title": "Judge financial holdings and case outcomes: Evidence from judge financial disclosures",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-14",
+      "authors": "Tuhin Harit, Sunil Parupati, Jedson Pereira Pinto, Gil Sadka",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101949",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101949",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70095",
@@ -5978,7 +6087,7 @@
       "journal": "The Accounting Review",
       "discipline": "Accounting",
       "date": "2026-10-09",
-      "authors": "Anil Arya, Brian Mittendorf, Ram N. V. Ramanan",
+      "authors": "Anil Arya, Ram N. V. Ramanan",
       "doi": "https://doi.org/10.2308/tar-2025-0280",
       "url": "https://doi.org/10.2308/tar-2025-0280",
       "abstract": "The once binary make-or-buy choice in firms’ sourcing has evolved in recent years into what is often a make-and-buy decision where the same input is both produced internally and procured externally. This paper presents a novel explanation for concurrent sourcing, one rooted in firms’ strategic positioning and intrinsically tied to their capacity choices. In our setting, a firm that chooses solely to make internally maximizes cost savings but prices away efficiency gains via intense retail competition. A firm that chooses solely to buy externally tempers competitive tendencies but finds input prices excessive. By choosing concurrent sourcing, a firm keeps average costs low (relying on external supply sparingly) while also credibly committing to reining in aggressive retail pricing due to the modestly higher marginal costs associated with outsourcing. This optimal middle ground is achieved by the firm strategically limiting its installed capacity. JEL Classifications: D43; L13; L23; M41.",
@@ -6521,6 +6630,23 @@
       "source_id": "S33323087"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101953",
+      "title": "Macroeconomic implications of accounting standards",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-07",
+      "authors": "Hyun Young Hwang, Eunhee Kim, Volker Laux",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101953",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101953",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1016/j.jfineco.2026.104374",
       "title": "Chronologically consistent large language models",
       "journal": "Journal of Financial Economics",
@@ -6663,6 +6789,25 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101951",
+      "title": "Managerial delegation within firms and peer information environment",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-10-05",
+      "authors": "Jalal Sani",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101951",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101951",
+      "abstract": "This paper examines whether and how the peer information environment – generated by peer firms’ disclosures and by the information intermediaries covering them – affects the CEO’s delegation of decision rights to division managers (DMs). Using an international survey dataset, I measure within-firm delegation of decision-making over capital investment, human capital investment, investment in new products, and sales. I find that CEOs delegate more to managers of divisions in country-industries with richer peer information environments. Cross-sectional tests highlight three underlying channels. Specifically, the results suggest that peer information (i) helps the CEO acquire information to reduce potential information disadvantages relative to DMs (CEO learning), (ii) mitigates CEO-DM agency frictions (agency mitigation), and (iii) provides DMs with relevant information to make better decisions (DM learning). While CEO learning reduces delegation, agency mitigation and DM learning increase it. These findings provide evidence that information about peers influences the internal organization of firms.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
     },
     {
       "id": "https://doi.org/10.1111/1911-3846.70077",
@@ -7077,131 +7222,6 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S160506855"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101951",
-      "title": "Managerial delegation within firms and peer information environment",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Jalal Sani",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101951",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101951",
-      "abstract": "This paper examines whether and how the peer information environment – generated by peer firms’ disclosures and by the information intermediaries covering them – affects the CEO’s delegation of decision rights to division managers (DMs). Using an international survey dataset, I measure within-firm delegation of decision-making over capital investment, human capital investment, investment in new products, and sales. I find that CEOs delegate more to managers of divisions in country-industries with richer peer information environments. Cross-sectional tests highlight three underlying channels. Specifically, the results suggest that peer information (i) helps the CEO acquire information to reduce potential information disadvantages relative to DMs (CEO learning), (ii) mitigates CEO-DM agency frictions (agency mitigation), and (iii) provides DMs with relevant information to make better decisions (DM learning). While CEO learning reduces delegation, agency mitigation and DM learning increase it. These findings provide evidence that information about peers influences the internal organization of firms.",
-      "score": 49,
-      "topics": [
-        "Corporate Finance"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101953",
-      "title": "Macroeconomic implications of accounting standards",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Hyun Young Hwang, Eunhee Kim, Volker Laux",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101953",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101953",
-      "abstract": "",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101955",
-      "title": "Video-based deception detection and financial fraud",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Binglei Duan, Danqi Hu, Hai Lu",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101955",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101955",
-      "abstract": "ABSTRACT Based on a comprehensive visual deception score constructed from China’s mandatorily disclosed IPO roadshow videos using computer vision and machine learning, we find that visual cues embedded in these videos predict IPO financial fraud. The predictive power is incremental to financial, textual, and audio indicators. Further analyses show that these cues are well grounded in psychology research and focusing on the psychology-based deception-cue-area features improves fraud predicting performance. Furthermore, decomposing each video into five topics, we find that only the deception score of the topic on financial performance is positively associated with financial fraud. We further show that insiders of firms with higher visual deception scores are more likely to sell shares shortly after lock-up periods expire, and these firms experience significantly lower subsequent stock returns. Our study demonstrates the feasibility and potential value of using video information for fraud detection in accounting and finance.",
-      "score": 49,
-      "topics": [
-        "AI"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101949",
-      "title": "Judge financial holdings and case outcomes: Evidence from judge financial disclosures",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Tuhin Harit, Sunil Parupati, Jedson Pereira Pinto, Gil Sadka",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101949",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101949",
-      "abstract": "",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101954",
-      "title": "The good idea dilemma",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Eti Einhorn, Nisan Langberg, Tsahi Versano",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101954",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101954",
-      "abstract": "Once a good idea comes to mind, it is hard to avoid wondering why no one else has already taken advantage of it. Is it because the idea is not as good as it initially appears? This concern gives rise to a dilemma over whether to pursue the idea or abandon it despite its apparent promise, a dilemma we call “the good idea dilemma”. Paradoxically, the more compelling an idea appears, the more puzzling it becomes that others have not exploited it, thereby deepening the dilemma. We study this dilemma in a continuous-time game with multiple players, analyzing idea adoption dynamics and their economic implications. The dilemma yields both under-implementation of good ideas and over-implementation of bad ideas. Its adverse consequences equally affect trivial ideas that arise frequently and creative ideas that rarely do, but intensify for ideas accessible to larger audiences or with riskier outcomes, even under risk neutrality.",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101956",
-      "title": "Unaffiliated component auditors and audit fee models: The case of lowballing",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Angela Pettinicchio, Peter F. Pope, Alessandra Scimeca",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101956",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101956",
-      "abstract": "Disclosure rules in many countries require public companies to report fees paid to the principal audit firm and its affiliates, but not to unaffiliated component auditors (UCAs). Reported fees thus depend on component auditor affiliation. We show that UCA involvement is significant in many countries. Using Italian private companies’ public filings, we find that UCA involvement is a statistically and economically significant source of bias in audit fee models. This bias is particularly relevant around principal auditor changes, when some subsidiaries temporarily retain UCAs before switching to auditors affiliated with the new principal auditor. The exclusion of fees paid to temporary UCAs explains the initial-year audit fee discount (lowballing) previously documented, which disappears once these omitted fees are accounted for. Our results suggest that lowballing reflects measurement bias rather than systematic strategic pricing. Because UCAs are common internationally and disclosure rules similarly exclude these fees, this bias extends beyond Italy.",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101957",
-      "title": "Diversification versus consumption motives for early exercise of employee stock options",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-10-01",
-      "authors": "Kevin J. Murphy, Marshall D. Vance",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101957",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101957",
-      "abstract": "",
-      "score": 49,
-      "topics": [
-        "Derivatives"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
     },
     {
       "id": "https://doi.org/10.1016/j.aos.2026.101663",
@@ -8147,6 +8167,25 @@
       "source_id": "S193228710"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101950",
+      "title": "Direct and indirect effects of transparency regulation",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-09-24",
+      "authors": "Matthias Breuer, Patricia Breuer",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101950",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101950",
+      "abstract": "We examine the direct and indirect effects of transparency regulation on economic activity. Using two distinct sources of regulatory variation—the varying extent of financial-reporting requirements and the staggered introduction of electronic business registers in Europe—, we find that direct exposure to transparency regulation tends to hurt focal firms’ economic activity (e.g., production and employment). By contrast, we find that indirect exposure to transparency regulation imposed on other related firms tends to help focal firms’ economic activity. In terms of relative magnitudes, we find that the negative direct and positive indirect effects tend to be of similar size, almost perfectly offsetting each other. Collectively, our evidence suggests that transparency regulation appears to primarily reallocate economic activity from more toward less regulated markets rather than help or hurt aggregate economic activity.",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1287/mnsc.2025.01449",
       "title": "Superstition Everywhere",
       "journal": "Management Science",
@@ -8184,6 +8223,23 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101952",
+      "title": "Navigating new accounting standards: Implications for firms and their auditors",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-09-23",
+      "authors": "Will Anding",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101952",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101952",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
     },
     {
       "id": "https://doi.org/10.1111/jofi.70019",
@@ -10034,42 +10090,6 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S160506855"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101952",
-      "title": "Navigating new accounting standards: Implications for firms and their auditors",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-09-01",
-      "authors": "Will Anding",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101952",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101952",
-      "abstract": "",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
-    },
-    {
-      "id": "https://doi.org/10.1016/j.jacceco.2026.101950",
-      "title": "Direct and indirect effects of transparency regulation",
-      "journal": "Journal of Accounting and Economics",
-      "discipline": "Accounting",
-      "date": "2026-09-01",
-      "authors": "Matthias Breuer, Patricia Breuer",
-      "doi": "https://doi.org/10.1016/j.jacceco.2026.101950",
-      "url": "https://doi.org/10.1016/j.jacceco.2026.101950",
-      "abstract": "We examine the direct and indirect effects of transparency regulation on economic activity. Using two distinct sources of regulatory variation—the varying extent of financial-reporting requirements and the staggered introduction of electronic business registers in Europe—, we find that direct exposure to transparency regulation tends to hurt focal firms’ economic activity (e.g., production and employment). By contrast, we find that indirect exposure to transparency regulation imposed on other related firms tends to help focal firms’ economic activity. In terms of relative magnitudes, we find that the negative direct and positive indirect effects tend to be of similar size, almost perfectly offsetting each other. Collectively, our evidence suggests that transparency regulation appears to primarily reallocate economic activity from more toward less regulated markets rather than help or hurt aggregate economic activity.",
-      "score": 40,
-      "topics": [
-        "Interdisciplinary"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S62142384"
     },
     {
       "id": "https://doi.org/10.1086/743929",
