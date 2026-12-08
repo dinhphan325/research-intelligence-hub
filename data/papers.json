@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-07T02:56:31.402270+00:00",
+  "updated_at": "2026-12-08T02:54:07.969927+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1016/j.aos.2026.101679",
+      "title": "The effects of advice attribution and the subjective sense of power on managers’ reliance on advice",
+      "journal": "Accounting, Organizations and Society",
+      "discipline": "Accounting",
+      "date": "2026-12-06",
+      "authors": "Clarence Goh",
+      "doi": "https://doi.org/10.1016/j.aos.2026.101679",
+      "url": "https://doi.org/10.1016/j.aos.2026.101679",
+      "abstract": "",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S198892436"
+    },
     {
       "id": "https://doi.org/10.1111/jofi.70107",
       "title": "Higher‐Moment Risk",
@@ -3847,7 +3864,7 @@
     },
     {
       "id": "https://doi.org/10.1016/j.jacceco.2026.101958",
-      "title": "Public Sentiment and Share Repurchases",
+      "title": "Public sentiment and share repurchases",
       "journal": "Journal of Accounting and Economics",
       "discipline": "Accounting",
       "date": "2026-11-01",
