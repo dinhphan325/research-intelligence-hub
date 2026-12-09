@@ -1,6 +1,117 @@
 {
-  "updated_at": "2026-12-08T02:54:07.969927+00:00",
+  "updated_at": "2026-12-09T03:04:38.054989+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1287/orsc.2024.19802",
+      "title": "Regulatory Agency Balancing Acts: Lobbying and Medical Device Approval",
+      "journal": "Organization Science",
+      "discipline": "Management",
+      "date": "2026-12-07",
+      "authors": "Jake B. Grandy, Joel Andrus, Zhe Xing, Jieun Lee",
+      "doi": "https://doi.org/10.1287/orsc.2024.19802",
+      "url": "https://doi.org/10.1287/orsc.2024.19802",
+      "abstract": "Lobbying is one of the primary nonmarket strategies firms use to shape regulatory outcomes, yet it is often treated as either an informational input that helps regulators make better decisions or a distortionary influence that undermines bureaucratic judgment. We develop a reputation-based theory of how regulators interpret lobbying under uncertainty. Because agencies are evaluated for both acting too quickly and acting too slowly, regulators use discretion over decision time to manage reputational risk. From this perspective, lobbying matters less as persuasion and more as sustained engagement that affects regulators’ confidence that foreseeable risks have been identified and addressed. We argue that the effects of lobbying depend on firm-level reputational cues that influence how regulators interpret lobbying activity, ultimately affecting the speed at which agencies grant regulatory approval. Using a novel data set of U.S. Food and Drug Administration medical device approvals from 2002 to 2021, we find that lobbying is associated with faster approval on average. However, following product recalls this effect can reverse, suggesting that regulators treat interaction as misplaced confidence and increase scrutiny to reduce exposure to decisions that may become reputationally costly. By contrast, innovation reputation signals strengthen the approval-accelerating effect of lobbying by making timely approval more defensible to external audiences. Our theory suggests that the success of lobbying depends on how regulators interpret it in light of firm reputational cues, providing a reputation-based explanation for prior mixed findings on lobbying effectiveness. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2024.19802 .",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1093/restud/rdag134",
+      "title": "Job Levels and Wages",
+      "journal": "The Review of Economic Studies",
+      "discipline": "Economics",
+      "date": "2026-12-07",
+      "authors": "Christian Bayer, Moritz Kuhn",
+      "doi": "https://doi.org/10.1093/restud/rdag134",
+      "url": "https://doi.org/10.1093/restud/rdag134",
+      "abstract": "Job levels summarize the complexity, autonomy, and responsibility involved in executing tasks. They are conceptually distinct from occupations and education. Our finding that job levels can be constructed from task execution data demonstrates their economic content. We present a novel theory of employer job design in which jobs with different levels emerge endogenously. Using matched employer-employee data, we demonstrate the theory-consistent mediating role of job levels in life-cycle wage growth, gender wage gaps, and returns to education and seniority. Our theory interprets some wage differences as arising from differences in human capital utilization and offers a new perspective on observed wage differences.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S88935262"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.02917",
+      "title": "Understanding Negative Risk-Return Trade-Offs",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-07",
+      "authors": "Aoxiang Yang",
+      "doi": "https://doi.org/10.1287/mnsc.2025.02917",
+      "url": "https://doi.org/10.1287/mnsc.2025.02917",
+      "abstract": "The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.06088",
+      "title": "Capturing Firm Economic Events",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-07",
+      "authors": "Khrystyna Bochkay, Roman Chychyla, Anthony Joffre, Jake Krupa",
+      "doi": "https://doi.org/10.1287/mnsc.2024.06088",
+      "url": "https://doi.org/10.1287/mnsc.2024.06088",
+      "abstract": "A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.07984",
+      "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-07",
+      "authors": "Jacqueline N. Lane, Léonard Boussioux, Charles Ayoubi, Ying Hao Chen, Camila Lin, Rebecca Spens, Pooja Wagh, Pei-Hsin Wang",
+      "doi": "https://doi.org/10.1287/mnsc.2024.07984",
+      "url": "https://doi.org/10.1287/mnsc.2024.07984",
+      "abstract": "How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .",
+      "score": 68,
+      "topics": [
+        "AI",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.5465/amj.2024.0499",
+      "title": "Anchored in Stigma: The Endurance of Harmful Stigmatized Practices in Longshore Work",
+      "journal": "Academy of Management Journal",
+      "discipline": "Management",
+      "date": "2026-12-07",
+      "authors": "Lucas Dufour, Meena Andiappan",
+      "doi": "https://doi.org/10.5465/amj.2024.0499",
+      "url": "https://doi.org/10.5465/amj.2024.0499",
+      "abstract": "This longitudinal study examines how and why longshore workers—a historically stigmatized occupation—maintained stigmatized practices even as the stigma surrounding their work and workers diminished over time. Drawing on data spanning 70 years, we find that longshore workers built occupational values in response to stigmatization. As technological advances reduced work-based stigma and declining employer and police violence lessened worker-based stigma, these changes were perceived to threaten values. Rather than abandoning stigmatized practices, longshore workers preserved physically demanding and violent behaviors, treating them as central to their occupation even when they became counterproductive. Their persistence illustrates how values built on stigmatization can anchor resistance to changes in work practices (e.g., mechanization, security measures) and labor relations (e.g., collaborative employer relations, police oversight)—even when they benefit the occupation. Through a mechanism we term “value anchoring,” we find that stigmatized practices can function as devices for protecting an occupation’s solidarity, autonomy, and boundaries, revealing how the legacies of stigma can persist long after the original conditions of stigma have receded.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S117778295"
+    },
     {
       "id": "https://doi.org/10.1016/j.aos.2026.101679",
       "title": "The effects of advice attribution and the subjective sense of power on managers’ reliance on advice",
@@ -2198,7 +2309,7 @@
       "authors": "Paul-Henri Moisson, Jean Tirole",
       "doi": "https://doi.org/10.1093/restud/rdag122",
       "url": "https://doi.org/10.1093/restud/rdag122",
-      "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyze the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favoritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
+      "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyse the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favouritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
       "score": 15,
       "topics": [],
       "ranking_status": "ABDC A* unverified",
@@ -10841,25 +10952,6 @@
       "score": 54,
       "topics": [
         "Corporate Finance",
-        "Interdisciplinary"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S206124708"
-    },
-    {
-      "id": "https://doi.org/10.1287/orsc.2024.19802",
-      "title": "Regulatory Balancing Acts: Lobbying and Medical Device Approval",
-      "journal": "Organization Science",
-      "discipline": "Management",
-      "date": "2026-08-25",
-      "authors": "Jake B. Grandy, Joel Andrus, Zhe Xing, Jieun Lee",
-      "doi": "https://doi.org/10.1287/orsc.2024.19802",
-      "url": "https://doi.org/10.1287/orsc.2024.19802",
-      "abstract": "Lobbying is one of the primary nonmarket strategies firms use to shape regulatory outcomes, yet it is often treated as either an informational input that helps regulators make better decisions or a distortionary influence that undermines bureaucratic judgment. We develop a reputation-based theory of how regulators interpret lobbying under uncertainty. Because agencies are evaluated for both acting too quickly and acting too slowly, regulators use discretion over decision time to manage reputational risk. From this perspective, lobbying matters less as persuasion and more as sustained engagement that affects regulators’ confidence that foreseeable risks have been identified and addressed. We argue that the effects of lobbying depend on firm-level reputational cues that influence how regulators interpret lobbying activity, ultimately affecting the speed at which agencies grant regulatory approval. Using a novel dataset of FDA medical device approvals from 2002 to 2021, we find that lobbying is associated with faster approval on average. However, following product recalls this effect can reverse, suggesting that regulators treat interaction as misplaced confidence and increase scrutiny to reduce exposure to decisions that may become reputationally costly. By contrast, innovation reputation signals strengthen the approval-accelerating effect of lobbying by making timely approval more defensible to external audiences. Our theory suggests that the success of lobbying depends on how regulators interpret it in light of firm reputational cues, providing a reputation-based explanation for prior mixed findings on lobbying effectiveness.",
-      "score": 40,
-      "topics": [
         "Interdisciplinary"
       ],
       "ranking_status": "ABDC A* unverified",
