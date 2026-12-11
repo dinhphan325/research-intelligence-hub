@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-10T03:38:39.544891+00:00",
+  "updated_at": "2026-12-11T03:33:59.914866+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1111/jofi.70109",
+      "title": "Eliciting Expectations",
+      "journal": "The Journal of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-09",
+      "authors": "Samuel M. Hartzmark, Abigail B. Sussman",
+      "doi": "https://doi.org/10.1111/jofi.70109",
+      "url": "https://doi.org/10.1111/jofi.70109",
+      "abstract": "We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels, directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S5353659"
+    },
+    {
+      "id": "https://doi.org/10.1017/s0022109026103433",
+      "title": "Measuring Local Climate Change Attention: Does It Affect Households and Firms?",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "discipline": "Finance",
+      "date": "2026-12-09",
+      "authors": "Leonard Kostovetsky, Lin Peng, Christopher Rauh, Muhammed Yönaç",
+      "doi": "https://doi.org/10.1017/s0022109026103433",
+      "url": "https://doi.org/10.1017/s0022109026103433",
+      "abstract": "We develop a novel, high-frequency measure of local climate change attention based on a comprehensive data set covering over 5,000 U.S. newspapers across all major population centers. Heightened attention significantly increases household investment in green ETFs and purchases of flood insurance, prompts local firms to discuss climate risk more frequently, and improves firms’ environmental performance. Our measure captures substantial spatial and temporal variation associated with local demographics, social media, and environmental events, and it reflects variation from newspaper ownership and peer attention. By contrast, a widely used existing climate attention measure shows no significant relationship with these household and firm outcomes.",
+      "score": 71,
+      "topics": [
+        "Corporate Finance",
+        "ESG"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S193228710"
+    },
+    {
+      "id": "https://doi.org/10.82444/warw.35249689",
+      "title": "Toxic content and user engagement on social media : evidence from a field experiment",
+      "journal": "American Economic Review",
+      "discipline": "Economics",
+      "date": "2026-12-09",
+      "authors": "Mateusz Stalinski",
+      "doi": "https://doi.org/10.82444/warw.35249689",
+      "url": "https://doi.org/10.82444/warw.35249689",
+      "abstract": "Most social media users have encountered toxic content online, but there is scarce evidence of how it impacts engagement. In a pre-registered browser extension field experiment, we randomly hid toxic content on Facebook, Twitter, and YouTube for six weeks. Lowering exposure to toxicity (i) reduced time spent, content consumption, advertising impressions; (ii) reduced the toxicity of user-generated content; and (iii) led to substitution to nontreated social media platforms. A complementary survey experiment shows toxic content triggers users’ curiosity, increasing engagement. Taken together, our results suggest that platforms face a trade-off between curbing toxicity and increasing engagement.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S23254222"
+    },
+    {
+      "id": "https://doi.org/10.1093/restud/rdag120",
+      "title": "Optimal Bailouts in Diversified Financial Networks",
+      "journal": "The Review of Economic Studies",
+      "discipline": "Economics",
+      "date": "2026-12-09",
+      "authors": "Krishna Dasaratha, Santosh S. Venkatesh, Rakesh Vohra",
+      "doi": "https://doi.org/10.1093/restud/rdag120",
+      "url": "https://doi.org/10.1093/restud/rdag120",
+      "abstract": "Widespread default involves substantial deadweight costs which could be countered by injecting capital into failing firms. Injections have positive spillovers that can trigger a repayment cascade. But which firms should a regulator bailout so as to maximize total firm value for a given amount of cash? While the problem is, in general, NP-hard, for a wide range of networks that arise from a stochastic block model, we show that the optimal bailout can be implemented by a simple policy that targets firms based on their characteristics and position in the network. Specific examples of the setting include core-periphery networks.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S88935262"
+    },
+    {
+      "id": "https://doi.org/10.1093/restud/rdag136",
+      "title": "Financial Frictions and the Market for Firms",
+      "journal": "The Review of Economic Studies",
+      "discipline": "Economics",
+      "date": "2026-12-09",
+      "authors": "Rafael Guntin, Federico Kochen",
+      "doi": "https://doi.org/10.1093/restud/rdag136",
+      "url": "https://doi.org/10.1093/restud/rdag136",
+      "abstract": "We study and quantify the aggregate implications of the trade of firms in the presence of financial frictions. Empirically, we document that one in four U.S. entrepreneurs purchased their business, with younger, smaller, and higher average revenue product of capital (ARPK) firms having the highest trading rates. After trade, capital outpaces output, reducing firms’ ARPK over time. To explain these findings, we propose a general equilibrium model of entrepreneurship with a frictional market for firms in which firm trade alleviates financial constraints. We show that the predictions of our theory are consistent with the cross-sectional and longitudinal facts. Quantitatively, taxing transactions in the market for firms generates sizable aggregate losses, reflecting the role of this market in improving allocative efficiency. The productivity gains from this market are potentially larger in less financially developed economies.",
+      "score": 49,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S88935262"
+    },
+    {
+      "id": "https://doi.org/10.1287/orsc.2024.19428",
+      "title": "Machine Predictions and Causal Explanations: Evidence from a Field Experiment",
+      "journal": "Organization Science",
+      "discipline": "Management",
+      "date": "2026-12-09",
+      "authors": "Xi Kang, Hyunjin Kim",
+      "doi": "https://doi.org/10.1287/orsc.2024.19428",
+      "url": "https://doi.org/10.1287/orsc.2024.19428",
+      "abstract": "A key role that decision-makers play in organizations is to provide causal explanations for their decisions. We study how AI affects decisions and their explanations, using a field experiment across mutual fund analysts at a leading investment research firm. We randomly assigned analysts to receive predictions from a proprietary machine learning algorithm and observed their decisions and explanations over six months. We find a tradeoff between decisions and explanations: machine predictions can improve one while worsening the other, a pattern most pronounced for inexperienced analysts. We argue this arises from a form of task interdependence: performing one task can build the understanding needed to perform another, which AI assistance can disrupt. These findings suggest that AI may improve decisions without building the understanding behind them.",
+      "score": 71,
+      "topics": [
+        "Corporate Finance",
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S206124708"
+    },
     {
       "id": "https://doi.org/10.1111/1475-679x.70099",
       "title": "Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation",
@@ -980,6 +1090,23 @@
       "topics": [
         "Cyber Risk"
       ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S160506855"
+    },
+    {
+      "id": "https://doi.org/10.2308/tar-2023-0733",
+      "title": "Customer Relative Performance Evaluation",
+      "journal": "The Accounting Review",
+      "discipline": "Accounting",
+      "date": "2026-12-01",
+      "authors": "Mary Ellen Carter, Jae Eun Choi, Karen L. Sedatole",
+      "doi": "https://doi.org/10.2308/tar-2023-0733",
+      "url": "https://doi.org/10.2308/tar-2023-0733",
+      "abstract": "We document evidence of customer relative performance evaluation (“customer RPE”), distinct from, and incremental to, industry peer RPE documented in prior research, as a mechanism for improving risk-sharing in CEO incentive contracts. We further examine the tradeoffs firms face when selecting a specific customer as an RPE peer. Firms are more likely to choose a customer that provides greater risk-sharing benefits. But this effect is mitigated when the expected costs of losing a customer are higher. Our study is the first to provide evidence of RPE filtering out factors unique to the firm’s downstream trading relationships, broadening our understanding of RPE and the selection of RPE peers outside a firm’s industry. Data Availability: Data are available from the public sources cited in the text. JEL Classifications: M10; M12; M40; M41; M52.",
+      "score": 15,
+      "topics": [],
       "ranking_status": "ABDC A* unverified",
       "ranking_edition": null,
       "source": "OpenAlex",
@@ -3288,7 +3415,7 @@
       "authors": "Fil Babalievsky, Kyle Herkenhoff, Lee E. Ohanian, Edward C. Prescott",
       "doi": "https://doi.org/10.1093/restud/rdag121",
       "url": "https://doi.org/10.1093/restud/rdag121",
-      "abstract": "Commercial real estate accounts for about 20% of the U.S. capital stock and is highly regulated. Yet relatively little is known about how these regulations affect economic activity or consumer welfare. This paper develops a spatial general equilibrium model of the U.S. economy with commercial real estate regulations and congestion effects, the latter providing a rationale for such regulations. The model constructs a panel of commercial real estate regulation indices for major U.S. metropolitan areas by exploiting variation in the share of parcel value attributable to land versus structures in tax assessor records compiled by Cotality. We find that a moderate relaxation of commercial real estate building regulations across U.S. cities generates large allocative efficiency gains, increasing output by 2.7% to 5.3% and welfare by 2.8% to 8.0% of lifetime consumption. We then extract the component of our regulatory indices that covaries with specific zoning attributes in LightBox data, including zoning height limits, and use it to simulate local deregulation policies. Relaxing height limits in New York City raises its output by 2.9%.",
+      "abstract": "Commercial real estate accounts for about 20% of the U.S. capital stock and is highly regulated. Yet relatively little is known about how these regulations affect economic activity or consumer welfare. This paper develops a spatial general equilibrium model of the U.S. economy with commercial real estate regulations and congestion effects, the latter providing a rationale for such regulations. The model constructs a panel of commercial real estate regulation indices for major U.S. metropolitan areas by exploiting variation in the share of parcel value attributable to land versus structures in tax assessor records compiled by Cotality. We find that a moderate relaxation of commercial real estate building regulations across U.S. cities generates large allocative efficiency gains, increasing output by 2.7%–5.3% and welfare by 2.8%–8.0% of lifetime consumption. We then extract the component of our regulatory indices that covaries with specific zoning attributes in LightBox data, including zoning height limits, and use it to simulate local deregulation policies. Relaxing height limits in New York City raises its output by 2.6%.",
       "score": 40,
       "topics": [
         "Interdisciplinary"
@@ -4444,7 +4571,7 @@
       "authors": "Hunt Allcott, Jason Baron, Thomas Sean Dee, Angela Lee Duckworth, Matthew Aaron Gentzkow, Brian Aaron Jacob",
       "doi": "https://doi.org/10.1093/qje/qjag050",
       "url": "https://doi.org/10.1093/qje/qjag050",
-      "abstract": "Schools across the U.S. have sharply restricted student use of phones during the school day. We evaluate one type of restriction—lockable phone pouches—using nationwide data combining a large-scale teacher survey, GPS pings, standardized test scores, and school administrative records, along with sales records from the largest pouch provider. Using a staggered difference-in-differences design, we find that pouch adoption substantially reduces phone use as measured by GPS pings and teacher reports. In the first year after adoption, disciplinary incidents increase, and we find suggestive evidence that student subjective well-being falls, consistent with short-term disruption. However, disciplinary effects fade, while the estimated effects on well-being appear to recover and become positive in later years. For academic achievement, average effects on test scores are consistently close to zero. High schools see modest positive effects, particularly in math, while middle schools see small negative effects. We find little evidence of effects on school attendance and no clear evidence of improvements in self-reported classroom attention or perceived online bullying.",
+      "abstract": "Schools across the United States have sharply restricted student use of phones during the school day. We evaluate one type of restriction—lockable phone pouches—using nationwide data combining a large-scale teacher survey, GPS pings, standardized test scores, and school administrative records, along with sales records from the largest pouch provider. Using a staggered difference-in-differences design, we find that pouch adoption substantially reduces phone use as measured by GPS pings and teacher reports. In the first year after adoption, disciplinary incidents increase, and we find suggestive evidence that student subjective well-being falls, consistent with short-term disruption. However, disciplinary effects fade, while the estimated effects on well-being appear to recover and become positive in later years. For academic achievement, average effects on test scores are consistently close to zero. High schools see modest positive effects, particularly in math, while middle schools see small negative effects. We find little evidence of effects on school attendance and no clear evidence of improvements in self-reported classroom attention or perceived online bullying.",
       "score": 15,
       "topics": [],
       "ranking_status": "ABDC A* unverified",
@@ -5183,7 +5310,7 @@
       "authors": "Jonathan Gruber A B, Adam Solomon",
       "doi": "https://doi.org/10.1093/qje/qjag051",
       "url": "https://doi.org/10.1093/qje/qjag051",
-      "abstract": "Intensifying climate change makes protection against natural disaster risk – either through ex ante insurance or ex post aid – a first-order public policy issue. Flood risk protection in the U.S. traditionally featured ex post aid through FEMA and heavily subsidized insurance through the National Flood Insurance Program (NFIP). In an effort to correct subsidy-induced overbuilding and under-mitigation in flood-prone areas, the NFIP recently moved to actuarially fair insurance premiums. But this change has two unintended consequences: a fiscal spillover onto FEMA disaster aid as insurance coverage declines in flood-prone areas, and household exposure to uninsurable reclassification risk from uncertain climate projections. We develop a model of optimal flood insurance that incorporates the static and dynamic tradeoffs of subsidizing premiums. We then use a variety of identification strategies and data to estimate the five key parameters needed to implement this model. We find that the fiscal spillover and reclassification risk protection benefits significantly outweigh the moral hazard costs, and that the optimal subsidy to flood insurance is 51%, comparable to the level of subsidization before the recent reform.",
+      "abstract": "Intensifying climate change makes protection against natural disaster risk—either through ex ante insurance or ex post aid—a first-order public policy issue. Flood risk protection in the United States traditionally featured ex post aid through FEMA and heavily subsidized insurance through the National Flood Insurance Program (NFIP). In an effort to correct subsidy-induced overbuilding and undermitigation in flood-prone areas, the NFIP recently moved to actuarially fair insurance premiums. But this change has two unintended consequences: a fiscal spillover onto FEMA disaster aid as insurance coverage declines in flood-prone areas, and household exposure to uninsurable reclassification risk from uncertain climate projections. We develop a model of optimal flood insurance that incorporates the static and dynamic trade-offs of subsidizing premiums. We use a variety of identification strategies and data to estimate the five key parameters needed to implement this model. We find that the fiscal spillover and reclassification risk protection benefits significantly outweigh the moral hazard costs, and that the optimal subsidy to flood insurance is 51%, comparable to the level of subsidization before the recent reform.",
       "score": 49,
       "topics": [
         "ESG"
