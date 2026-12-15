@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:33:51.102609+00:00",
+  "updated_at": "2026-12-15T03:34:28.333580+00:00",
   "papers": [
     {
       "id": "https://doi.org/10.1111/jofi.70101",
@@ -1284,9 +1284,11 @@
       "authors": "Tobias Broer, Alexandre N. Kohlhas, Kurt Mitman, Kathrin Schlafmann",
       "doi": "https://doi.org/10.1086/745133",
       "url": "https://doi.org/10.1086/745133",
-      "abstract": "",
-      "score": 15,
-      "topics": [],
+      "abstract": "We document systematic differences in macroeconomic expectations across U.S. households and rationalize our findings with a theory of information choice. We embed this theory into an incomplete-markets model with aggregate risk. Our model is quantitatively consistent with the pattern of expectation heterogeneity in the data. Relative to a full-information counterpart, our model implies substantially increased macroeconomic volatility and inequality. We show through the example of a wealth tax that neglecting the information channel leads to erroneous conclusions about the effects of policies. While in the model without information choice a wealth tax reduces wealth inequality, in our framework it reduces information acquired in the economy, leading to increased volatility and higher wealth inequality in equilibrium.",
+      "score": 49,
+      "topics": [
+        "Derivatives"
+      ],
       "ranking_status": "ABDC A* unverified",
       "ranking_edition": null,
       "source": "OpenAlex",
@@ -6022,7 +6024,7 @@
       "journal": "Journal of Political Economy",
       "discipline": "Economics",
       "date": "2026-10-20",
-      "authors": "B. Douglas Berhneim, Kristy Kim, Dmitry Taubinsky",
+      "authors": "B. Douglas Bernheim, Kristy Kim, Dmitry Taubinsky",
       "doi": "https://doi.org/10.1086/744577",
       "url": "https://doi.org/10.1086/744577",
       "abstract": "",
@@ -8216,7 +8218,7 @@
       "journal": "The Quarterly Journal of Economics",
       "discipline": "Economics",
       "date": "2026-10-01",
-      "authors": "Ned Augenblick, Brooke Kelsey Jack, Supreet Kaur, Felix Masiye, Nicholas A. Swanson",
+      "authors": "Ned Augenblick, Brooke Kelsey Jack, Supreet Kaur, Felix Masiye, Nicholas Swanson",
       "doi": "https://doi.org/10.1093/qje/qjag035",
       "url": "https://doi.org/10.1093/qje/qjag035",
       "abstract": "People may fail to recall and use information they already know when making decisions. We empirically investigate whether such “retrieval failures” distort consumption-smoothing behavior among Zambian farmers, who derive their income from one annual harvest and spend it over the course of the year. We document that individuals underestimate upcoming spending by 50%, creating scope for undersaving. To improve recall, we randomize an intervention that prompts people to think through their future expenses associatively in categories—without providing any external information or guidance. Treated individuals increase “remembered” expenses by 36%–60%; as predicted by the memory literature, effects are concentrated among small, irregular, and stochastic items. Immediate spending drops and, six weeks after the intervention, treated households hold 15% higher savings. They subsequently enter the hungry season—the final months of the year when consumption typically declines sharply—with one additional month of savings, leading to a flatter spending profile over the year. Households use the increased savings to self-finance additional farm investment, resulting in a 9% increase in the next year’s crop revenue. We replicate the intervention’s effect on beliefs among low-income Americans, suggesting that retrieval failures generalize across settings and populations.",
