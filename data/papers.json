@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-22T02:47:13.340941+00:00",
+  "updated_at": "2026-12-23T02:45:13.072206+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1287/orsc.2024.19062",
+      "title": "Wrongdoers or Saviors? Chief Executive Officer (CEO) Activism, Media Partisanship, and the Media’s Construction of CEO Infamy and Celebrity",
+      "journal": "Organization Science",
+      "discipline": "Management",
+      "date": "2026-12-21",
+      "authors": "G. Alessandra Rizzi, Vilmos F. Misangyi",
+      "doi": "https://doi.org/10.1287/orsc.2024.19062",
+      "url": "https://doi.org/10.1287/orsc.2024.19062",
+      "abstract": "This study advances research on social evaluations by theorizing how partisan media construct chief executive officer (CEO) infamy through dramaturgical logics distinct from those underlying CEO celebrity. Moving beyond conceptualizations of infamy as merely negative celebrity, we argue that infamy emerges through simple melodramatic narratives casting CEOs as wrongdoers, whereas celebrity involves more complex dramatized narratives portraying CEOs as saviors. Focusing on CEOs’ liberal sociopolitical activism—a visible, ideologically charged action that departs from conventional executive roles—we theorize that this behavior generates divergent constructions in partisan media: infamy in conservative outlets and celebrity in liberal outlets. We further argue that activism more readily generates infamy than celebrity because melodramatic narratives are simpler to construct and negative deviance is more readily perceived than positive deviance. We examine two moderators of these relationships. Firm performance differentially shapes these constructions, with poorer performance intensifying conservative-media infamy and stronger performance amplifying liberal-media celebrity. CEO social media engagement, conversely, attenuates both by constraining traditional media’s narrative discretion and reducing activism’s newsworthiness. We develop a large language model–based annotation system capturing CEO-directed sentiment, role attributions, and dramaturgical narratives in media articles. Analyzing 91,608 articles covering 705 S&P 500 CEOs across 45 ideologically polarized U.S. media outlets between 2016 and 2022, we find broad support for our hypotheses across our main and extensive supplemental analyses. Our findings advance understanding of CEO infamy and social evaluations mor",
+      "score": 54,
+      "topics": [
+        "AI",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1287/orsc.2022.17147",
+      "title": "Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time",
+      "journal": "Organization Science",
+      "discipline": "Management",
+      "date": "2026-12-21",
+      "authors": "Jack Lewis Fraser, Pınar Özcan",
+      "doi": "https://doi.org/10.1287/orsc.2022.17147",
+      "url": "https://doi.org/10.1287/orsc.2022.17147",
+      "abstract": "Machine learning capabilities have become important strategic assets, yet little is known about how their technical characteristics affect the competitive advantage of the firms that build them. Through an inductive, multicase study tracking six early-stage machine learning ventures in an accelerator program, we explore how their phases of specialization and exploration may be constrained by properties of the underlying technology. Our findings show how training data, learning paradigms, and model outputs depend on one another and on the applications they serve, and how these relationships change over time. This interdependence shapes firms’ growth paths, alternately expanding or limiting the strategic options available to them. Characteristics that confer an early competitive advantage can constrain later growth. We discuss the implications for strategy research on competitive advantage and path dependence in machine learning ventures.",
+      "score": 71,
+      "topics": [
+        "Derivatives",
+        "AI"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S206124708"
+    },
+    {
+      "id": "https://doi.org/10.1086/743915",
+      "title": "The Macroeconomic Dynamics of Labor Market Policies",
+      "journal": "Journal of Political Economy",
+      "discipline": "Economics",
+      "date": "2026-12-21",
+      "authors": "Erik G. Hurst, Patrick J. Kehoe, Elena Pastorino, Thomas Winberry",
+      "doi": "https://doi.org/10.1086/743915",
+      "url": "https://doi.org/10.1086/743915",
+      "abstract": "We develop a dynamic macroeconomic framework with worker heterogeneity, putty-clay adjustment frictions, and firm monopsony power to study the distributional impact of labor market policies over time. Our framework reconciles the well-known tension between low short-run and high long-run elasticities of substitution across inputs of production, especially among workers with different skills within a same education group. We use this framework to evaluate the effects of redistributive policies such as the minimum wage and the Earned Income Tax Credit. We argue that since these policies generate slow transition dynamics that can differ greatly in the short and long run, a serious assessment of their overall impact must take account of the entire time path of the responses they induce. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S95323914"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.01338",
+      "title": "Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-21",
+      "authors": "Wilson Lin, Song‐Hee Kim, Jordan D. Tong",
+      "doi": "https://doi.org/10.1287/mnsc.2025.01338",
+      "url": "https://doi.org/10.1287/mnsc.2025.01338",
+      "abstract": "Algorithm aversion captures the idea that people may avoid algorithms even when the algorithm generally performs better than oneself. Other authors have theorized and presented experimental evidence that a cause of algorithm aversion is algorithm feedback asymmetry: People lose confidence in algorithms more quickly than in themselves after seeing them make the same mistake. We interpret and test this hypothesis using field data from more than 221,000 insulin-dosing decisions and fail to find support for it, with suggestive evidence instead in the opposite direction: Patients decrease algorithm use less after an algorithm mistake than they increase it after their own mistake. Two laboratory experiments reconcile this apparent contradiction by showing that these results reflect two phenomena. In one-shot decisions, we replicate the previous result that initial exposure to performance feedback reduces subsequent algorithm use relative to no feedback, which we call algorithm feedback-exposure asymmetry. In repeated decisions, however, we find no evidence of a corresponding dynamic algorithm feedback asymmetry against algorithms: People do not respond more negatively to the algorithm’s prior-period performance than to their own and may weakly favor the algorithm. Moreover, the algorithm feedback-exposure effect varies with elicited prior beliefs about the algorithm: It is strongest among participants with relatively favorable beliefs and is statistically insignificant among those with relatively low beliefs. Our findings suggest that people’s response to performance feedback does not uniformly generate algorithm aversion. Instead, its effects vary with decision context and prior beliefs, and in repeated settings, people may weakly favor the algorithm over the self. This pape",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.05538",
+      "title": "Switchback Experiments Under Geometric Mixing",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-21",
+      "authors": "Yu‐Chen Hu, Stefan Wager",
+      "doi": "https://doi.org/10.1287/mnsc.2024.05538",
+      "url": "https://doi.org/10.1287/mnsc.2024.05538",
+      "abstract": "The switchback is an experimental design that measures treatment effects by repeatedly turning an intervention on and off for a whole system. Switchback experiments are a robust way to overcome cross-unit spillover effects; however, they are vulnerable to bias from temporal carryovers. In this paper, we consider properties of switchback experiments in Markovian systems that mix at a geometric rate. We find that, in this setting, standard switchback designs suffer considerably from carryover bias: their estimation error decays as [Formula: see text] in terms of the experiment horizon T, whereas in the absence of carryovers, a faster rate of [Formula: see text] would have been possible. We also show, however, that judicious use of burn-in periods can considerably improve the situation and enable errors that decay as [Formula: see text]. Our formal results are mirrored in an empirical evaluation. This paper was accepted by Vivek Farias, data science. Funding: This work was supported by the National Science Foundation [Grant SES-2242876]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05538 .",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2025.00184",
+      "title": "Does Knowledge Protection Spur Common Ownership?",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-21",
+      "authors": "Jiaying Li, Jiajun Tao",
+      "doi": "https://doi.org/10.1287/mnsc.2025.00184",
+      "url": "https://doi.org/10.1287/mnsc.2025.00184",
+      "abstract": "This paper examines whether the quest for information sharing drives the rise in common ownership. Our empirical setting exploits a state-level trade secret protection law that creates information frictions by restricting the mobility of knowledgeable workers across firms. Using a difference-in-differences framework, we find that these information frictions significantly increase common ownership, particularly in industries with greater human capital dependence, employee mobility, and technology spillover potential. The effect is driven predominantly by long-term and active investors, who have stronger incentives to influence corporate strategies. We further show that increased common ownership under the Inevitable Disclosure Doctrine (IDD) is associated with improved innovation outcomes, stronger operating performance, and greater interfirm knowledge diffusion. Overall, our findings suggest that the need for information sharing can be an important driver of common ownership. This paper was accepted by Maria Guadalupe, business strategy Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00184 .",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
     {
       "id": "https://doi.org/10.1017/s0022109026103640",
       "title": "Individuals’ Equity Investment and Birth Order",
@@ -1108,7 +1218,7 @@
       "journal": "The Journal of Finance",
       "discipline": "Finance",
       "date": "2026-12-09",
-      "authors": "Raghuram G. Rajan, RODNEY RAMCHARAN",
+      "authors": "Raghuram G. Rajan, Rodney Ramcharan",
       "doi": "https://doi.org/10.1111/jofi.70103",
       "url": "https://doi.org/10.1111/jofi.70103",
       "abstract": "The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.",
@@ -4231,25 +4341,6 @@
       "source_id": "S206124708"
     },
     {
-      "id": "https://doi.org/10.1287/orsc.2024.19062",
-      "title": "Wrongdoers or Saviors? CEO Activism, Media Partisanship, and the Media’s Construction of CEO Infamy and Celebrity",
-      "journal": "Organization Science",
-      "discipline": "Management",
-      "date": "2026-11-13",
-      "authors": "G. Alessandra Rizzi, Vilmos F. Misangyi",
-      "doi": "https://doi.org/10.1287/orsc.2024.19062",
-      "url": "https://doi.org/10.1287/orsc.2024.19062",
-      "abstract": "This study advances research on social evaluations by theorizing how partisan media construct CEO infamy through dramaturgical logics distinct from those underlying CEO celebrity. Moving beyond conceptualizations of infamy as merely negative celebrity, we argue that infamy emerges through simple melodramatic narratives casting CEOs as wrongdoers, whereas celebrity involves more complex dramatized narratives portraying CEOs as saviors. Focusing on CEOs’ liberal sociopolitical activism—a visible, ideologically-charged action that departs from conventional executive roles—we theorize that this behavior generates divergent constructions in partisan media: infamy in conservative outlets and celebrity in liberal outlets. We further argue that activism more readily generates infamy than celebrity because melodramatic narratives are simpler to construct and negative deviance is more readily perceived than positive deviance. We examine two moderators of these relationships. Firm performance differentially shapes these constructions, with poorer performance intensifying conservative-media infamy and stronger performance amplifying liberal-media celebrity. CEO social media engagement, conversely, attenuates both by constraining traditional media’s narrative discretion and reducing activism’s newsworthiness. We develop an LLM-based annotation system capturing CEO-directed sentiment, role attributions, and dramaturgical narratives in media articles. Analyzing 91,608 articles covering 705 S&P 500 CEOs across 45 ideologically polarized U.S. media outlets between 2016 and 2022, we find broad support for our hypotheses across our main and extensive supplemental analyses. Our findings advance understanding of CEO infamy and social evaluations more generally by revealing how partisan medi",
-      "score": 40,
-      "topics": [
-        "Interdisciplinary"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S206124708"
-    },
-    {
       "id": "https://doi.org/10.1287/orsc.2024.19313",
       "title": "How Firms Respond to Carbon Taxation",
       "journal": "Organization Science",
@@ -4661,26 +4752,6 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S117778295"
-    },
-    {
-      "id": "https://doi.org/10.1287/orsc.2022.17147",
-      "title": "Growth Paths in Early Machine Learning Ventures: Technical Configuration and Competitive Advantage Over Time",
-      "journal": "Organization Science",
-      "discipline": "Management",
-      "date": "2026-11-10",
-      "authors": "Jack Lewis Fraser, Pınar Özcan",
-      "doi": "https://doi.org/10.1287/orsc.2022.17147",
-      "url": "https://doi.org/10.1287/orsc.2022.17147",
-      "abstract": "Machine learning capabilities have become important strategic assets, yet little is known about how their technical characteristics affect the competitive advantage of the firms that build them. Through an inductive, multicase study tracking six early-stage machine learning ventures in an accelerator program, we explore how their phases of specialization and exploration may be constrained by properties of the underlying technology. Our findings show how training data, learning paradigms, and model outputs depend on one another and on the applications they serve, and how these relationships change over time. This interdependence shapes firms’ growth paths, alternately expanding or limiting the strategic options available to them. Characteristics that confer an early competitive advantage can constrain later growth. We discuss the implications for strategy research on competitive advantage and path dependence in machine learning ventures.",
-      "score": 71,
-      "topics": [
-        "Derivatives",
-        "AI"
-      ],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S206124708"
     },
     {
       "id": "https://doi.org/10.1287/mnsc.2024.05007",
@@ -7853,7 +7924,7 @@
       "journal": "The Accounting Review",
       "discipline": "Accounting",
       "date": "2026-10-09",
-      "authors": "Carlyle Burd, Victor Ferguson",
+      "authors": "Carlyle S. Burd, Victor Ferguson",
       "doi": "https://doi.org/10.2308/tar-2024-0708",
       "url": "https://doi.org/10.2308/tar-2024-0708",
       "abstract": "We examine how foreign non-income tax shocks affect U.S. product markets. Our setting is the politically motivated tariffs on U.S. whiskey exports levied during the 2018 trade war, which created an exogenous negative foreign demand shock for domestic producers. Using a difference-in-differences design we show that, on average, U.S. whiskey producers decrease U.S. product prices and thus increase domestic sales volume following the export tariffs. However, we find evidence of strategic pricing, as producers increase prices of locally produced products in primary production states (Kentucky and Tennessee) and more significantly decrease prices in states where whiskey consumption is less popular. Further, we show that U.S. whiskey producers implement smaller product price decreases in states with greater tariff-related media exposure and reduce advertising spending nationwide but not in Kentucky and Tennessee. Taken together, these findings provide timely evidence regarding how foreign trade restrictions impact the U.S. product market and consumer outcomes. Data Availability: NielsenIQ Retail Scanner Data are available through the Kilts Center for Marketing at the University of Chicago Booth School of Business (http://research.chicagobooth.edu/nielsen). Kantar Advertising Insights data are available by subscription. GDELT data are available at https://www.gdeltproject.org/. JEL Classifications: M40; M41; F10; F13; F14.",
@@ -11778,23 +11849,6 @@
       "ranking_edition": null,
       "source": "OpenAlex",
       "source_id": "S33323087"
-    },
-    {
-      "id": "https://doi.org/10.1086/743915",
-      "title": "The Macroeconomic Dynamics of Labor Market Polices",
-      "journal": "Journal of Political Economy",
-      "discipline": "Economics",
-      "date": "2026-08-31",
-      "authors": "Erik G. Hurst, Patrick J. Kehoe, Elena Pastorino, Thomas Winberry",
-      "doi": "https://doi.org/10.1086/743915",
-      "url": "https://doi.org/10.1086/743915",
-      "abstract": "We develop a dynamic macroeconomic framework with worker heterogeneity, putty-clay adjustment frictions, and firm monopsony power to study the distributional impact of labor market policies over time. Our framework reconciles the well-known tension between low short-run and high long-run elasticities of substitution across inputs of production, especially among workers with different skills within a same education group. We use this framework to evaluate the effects of redistributive policies such as the minimum wage and the Earned Income Tax Credit. We argue that since these policies generate slow transition dynamics that can differ greatly in the short and long run, a serious assessment of their overall impact must take account of the entire time path of the responses they induce.",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S95323914"
     },
     {
       "id": "https://doi.org/10.5465/amj.2024.1013",
