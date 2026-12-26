@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:45:38.590891+00:00",
+  "updated_at": "2026-12-26T08:22:05.854314+00:00",
   "papers": [
     {
       "id": "https://doi.org/10.1093/rof/rfag065",
@@ -305,6 +305,23 @@
       "topics": [
         "Corporate Finance"
       ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S65924262"
+    },
+    {
+      "id": "https://doi.org/10.1111/1911-3846.70106",
+      "title": "CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC",
+      "journal": "Contemporary Accounting Research",
+      "discipline": "Accounting",
+      "date": "2026-12-22",
+      "authors": "",
+      "doi": "https://doi.org/10.1111/1911-3846.70106",
+      "url": "https://doi.org/10.1111/1911-3846.70106",
+      "abstract": "The purpose of the CAR Reviewer Recognition Program is to annually recognize reviewers, nominated by the Editors, who regularly perform exceptionally high-quality and timely reviews. CAR has a long-standing tradition of providing thoughtful and constructive reviews, so to receive recognition under this program is a very noteworthy accomplishment. Of the 564 individuals who submitted high-quality reviews from June 1, 2025, to June 1, 2026, the 19 listed below were selected by the Editors as being especially worthy of receiving recognition. Congratulations and thank you to each of them!",
+      "score": 15,
+      "topics": [],
       "ranking_status": "ABDC A* unverified",
       "ranking_edition": null,
       "source": "OpenAlex",
@@ -1999,14 +2016,14 @@
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag057",
-      "title": "A Model of Monetary Singleness",
+      "title": "A model of monetary singleness",
       "journal": "Review of Finance",
       "discipline": "Finance",
       "date": "2026-12-03",
       "authors": "Benjamin Hemingway",
       "doi": "https://doi.org/10.1093/rof/rfag057",
       "url": "https://doi.org/10.1093/rof/rfag057",
-      "abstract": "New forms of private digital money raise questions about monetary singleness, whereby different forms of money are valued at par and can be used regardless of issuer. This paper develops a three-period banking model in which issuers choose their liabilities’ repayment baskets and transferability. The model shows that par valuation is neither necessary nor sufficient for efficient investment. Even within a common nominal currency, differences between repayment promises and issuer resources create settlement burdens that constrain investment as they increase, leading to transfer fees and eventually preventing payments using another issuer’s liabilities. Coordination on a shared unit of account extends exchange without fees but can leave investment constrained when the shared repayment basket is poorly aligned with issuer resources. Central bank reserves can support efficient exchange without fees, while cash provides an alternative public settlement channel that preserves opportunities for trade.",
+      "abstract": "New forms of private digital money raise questions about monetary singleness, whereby different forms of money are valued at par and can be used regardless of issuer. This article develops a three-period banking model in which issuers choose their liabilities’ repayment baskets and transferability. The model shows that par valuation is neither necessary nor sufficient for efficient investment. Even within a common nominal currency, differences between repayment promises and issuer resources create settlement burdens that constrain investment as they increase, leading to transfer fees and eventually preventing payments using another issuer’s liabilities. Coordination on a shared unit of account extends exchange without fees but can leave investment constrained when the shared repayment basket is poorly aligned with issuer resources. Central bank reserves can support efficient exchange without fees, while cash provides an alternative public settlement channel that preserves opportunities for trade.",
       "score": 49,
       "topics": [
         "Corporate Finance"
@@ -2721,23 +2738,6 @@
       "source_id": "S160506855"
     },
     {
-      "id": "https://doi.org/10.1111/1911-3846.70106",
-      "title": "CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC",
-      "journal": "Contemporary Accounting Research",
-      "discipline": "Accounting",
-      "date": "2026-12-01",
-      "authors": "",
-      "doi": "https://doi.org/10.1111/1911-3846.70106",
-      "url": "https://doi.org/10.1111/1911-3846.70106",
-      "abstract": "The purpose of the CAR Reviewer Recognition Program is to annually recognize reviewers, nominated by the Editors, who regularly perform exceptionally high-quality and timely reviews. CAR has a long-standing tradition of providing thoughtful and constructive reviews, so to receive recognition under this program is a very noteworthy accomplishment. Of the 564 individuals who submitted high-quality reviews from June 1, 2025, to June 1, 2026, the 19 listed below were selected by the Editors as being especially worthy of receiving recognition. Congratulations and thank you to each of them!",
-      "score": 15,
-      "topics": [],
-      "ranking_status": "ABDC A* unverified",
-      "ranking_edition": null,
-      "source": "OpenAlex",
-      "source_id": "S65924262"
-    },
-    {
       "id": "https://doi.org/10.1111/jofi.70102",
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
       "journal": "The Journal of Finance",
@@ -2758,14 +2758,14 @@
     },
     {
       "id": "https://doi.org/10.1093/rof/rfag060",
-      "title": "Shadow of Loss: Mutual Fund Tail Behavior and Investor Flows",
+      "title": "Shadow of loss: mutual fund tail behavior and investor flows",
       "journal": "Review of Finance",
       "discipline": "Finance",
       "date": "2026-11-30",
       "authors": "Yong Jun Chen, Wenting Dai",
       "doi": "https://doi.org/10.1093/rof/rfag060",
       "url": "https://doi.org/10.1093/rof/rfag060",
-      "abstract": "We document that mutual fund flows are negatively sensitive to the left-tail behavior of fund returns, even after controlling for conventional measures of fund performance and characteristics. Beyond US mutual funds, we find consistent patterns in individual households, non-US mutual funds, and separately managed accounts. Further analyses reveal that the sensitivity of fund flows to tail behavior is particularly pronounced among investors with prior tail loss experiences, following recent tail episodes, during periods of stress, and among retail rather than institutional investors. Finally, flows driven by tail behavior do not contain predictive information for future fund performance. Overall, these findings suggest that fund investors incorporate their investment experiences when making fund choices. JEL Classification: G11, G12, G23",
+      "abstract": "We document that mutual fund flows are negatively sensitive to the left-tail behavior of fund returns, even after controlling for conventional measures of fund performance and characteristics. Beyond US mutual funds, we find consistent patterns in individual households, non-US mutual funds, and separately managed accounts. Further analyses reveal that the sensitivity of fund flows to tail behavior is particularly pronounced among investors with prior tail loss experiences, following recent tail episodes, during periods of stress, and among retail rather than institutional investors. Finally, flows driven by tail behavior do not contain predictive information for future fund performance. Overall, these findings suggest that fund investors incorporate their investment experiences when making fund choices.",
       "score": 49,
       "topics": [
         "Corporate Finance"
