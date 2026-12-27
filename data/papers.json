@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-26T08:22:05.854314+00:00",
+  "updated_at": "2026-12-27T08:28:51.198335+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1093/rof/rfag062",
+      "title": "The Hedging Cost Channel of Monetary Policy Transmission: Evidence from Cross-Border Bond Flows",
+      "journal": "Review of Finance",
+      "discipline": "Finance",
+      "date": "2026-12-26",
+      "authors": "Ahmed Ahmed, Boris Hofmann, Martin Schmitz",
+      "doi": "https://doi.org/10.1093/rof/rfag062",
+      "url": "https://doi.org/10.1093/rof/rfag062",
+      "abstract": "This paper uses security-level data from euro area investment funds to analyze how foreign investors adjust their bond portfolios in response to US monetary policy. When US policy tightens, FX hedging mandates dampen funds’ allocation to US dollar bonds and tilt their remaining dollar holdings toward higher-yielding, lower-rated investment-grade securities. This reversal of the classical risk-taking channel, in which tightening dampens reach for yield, is our main contribution. This pattern is consistent with a hedging-cost channel. Because funds roll short-term currency hedges, tightening raises hedging costs while the US yield curve typically flattens. When the US yield curve flattens relative to the euro curve, hedged yields on safer dollar bonds fall relative to comparable euro bonds. Finally, we provide suggestive evidence that purchases by funds with FX hedging mandates are followed by greater credit-spread compression than purchases by funds without such mandates, particularly when US policy rates are high.",
+      "score": 83,
+      "topics": [
+        "Corporate Finance",
+        "Derivatives"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S131117787"
+    },
     {
       "id": "https://doi.org/10.1093/rof/rfag065",
       "title": "The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks",
@@ -1651,14 +1671,14 @@
     },
     {
       "id": "https://doi.org/10.1093/restud/rdag133",
-      "title": "Does Speculation in Financial Markets have Real Effects?",
+      "title": "Does Speculation in Financial Markets Have Real Effects?",
       "journal": "The Review of Economic Studies",
       "discipline": "Economics",
       "date": "2026-12-08",
       "authors": "Tao Li, Mark Loewenstein",
       "doi": "https://doi.org/10.1093/restud/rdag133",
       "url": "https://doi.org/10.1093/restud/rdag133",
-      "abstract": "We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ EIS is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.",
+      "abstract": "We model investors with recursive preferences who disagree about real productivity and extraneous risks in a production economy with piecewise linear convex adjustment costs. The discontinuous marginal adjustment costs, jointly with disagreement, result in shifts between the “smooth” and “sticky” equilibrium investment phases. Speculation in financial markets, especially on extraneous risk, can decrease or increase real investment and asset prices depending on whether investors’ elasticity of intertemporal substitution is less than or greater than 1. Speculation on extraneous risk increases asset (consumption/investment) volatility when equilibrium investment policy is “sticky” (“smooth”). Quantitative studies show that disagreement over extraneous risk can explain variations in aggregate investment, valuation, and volatility of the S&P 500 index, and that model measures of sentiment and disagreement dispersion are highly correlated with their empirical counterparts.",
       "score": 71,
       "topics": [
         "Corporate Finance",
@@ -2404,7 +2424,7 @@
       "journal": "American Economic Review",
       "discipline": "Economics",
       "date": "2026-12-01",
-      "authors": "Michael J Dickstein, Jihye Jeon, Eduardo Morales",
+      "authors": "Michael J Dickstein, Jihye Jeon, Eduardo Manuel Morales",
       "doi": "https://doi.org/10.1257/aer.20231717",
       "url": "https://doi.org/10.1257/aer.20231717",
       "abstract": "Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)",
@@ -2494,7 +2514,7 @@
       "journal": "Journal of Political Economy",
       "discipline": "Economics",
       "date": "2026-12-01",
-      "authors": "David Card, Ciprian Domnisoru, Seth Sanders, Lowell Taylor, Victoria M. Udalova",
+      "authors": "David Card, Ciprian Domnisoru, Seth Sanders, Lowell J. Taylor, Victoria M. Udalova",
       "doi": "https://doi.org/10.1086/744712",
       "url": "https://doi.org/10.1086/744712",
       "abstract": "",
