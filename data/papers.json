@@ -1,6 +1,120 @@
 {
-  "updated_at": "2026-12-29T09:16:00.610806+00:00",
+  "updated_at": "2026-12-30T09:06:48.836064+00:00",
   "papers": [
+    {
+      "id": "https://doi.org/10.1016/j.jfineco.2026.104426",
+      "title": "Shared culture and technological innovation: Evidence from corporate R&D teams",
+      "journal": "Journal of Financial Economics",
+      "discipline": "Finance",
+      "date": "2026-12-29",
+      "authors": "Tristan Fitzgerald, Xiaoding Liu",
+      "doi": "https://doi.org/10.1016/j.jfineco.2026.104426",
+      "url": "https://doi.org/10.1016/j.jfineco.2026.104426",
+      "abstract": "",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S149240962"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.07381",
+      "title": "Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-29",
+      "authors": "Yingfei Wang, Hamed Mamani, David Glen Coffey, Zhijin Zhou",
+      "doi": "https://doi.org/10.1287/mnsc.2024.07381",
+      "url": "https://doi.org/10.1287/mnsc.2024.07381",
+      "abstract": "Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment selection as a Bayesian contextual bandit, with the goal of maximizing overall survival outcomes. We develop a multilevel Bayesian linear Thompson sampling policy to learn patients’ heterogeneous responses to treatment decisions, which allows us to account for patient- and line of therapy–level heterogeneity with limited observations. To address the challenge of evaluating adaptive policies from observational data, we develop a clinically grounded patient-trajectory simulator based on a hidden Markov model, which captures latent disease progression and simulates progression-free survival (PFS) under alternative treatment actions. We evaluate the performance of our policy on clinical data collected from 803 patients treated over 17 years at Seattle Cancer Care Alliance. Our model-based analysis suggests that the proposed policy achieves a 16.14% predicted improvement in average PFS per line of therapy per patient relative to observed clinical practice, with larger predicted gains for older or high-risk patients with more complications. The proposed policy also significantly outperforms other benchmark policies. Results remain consistent across multiple off-policy evaluation methods. ",
+      "score": 15,
+      "topics": [],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.08847",
+      "title": "The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-29",
+      "authors": "Chen M. Wang, Gregory Weitzner",
+      "doi": "https://doi.org/10.1287/mnsc.2024.08847",
+      "url": "https://doi.org/10.1287/mnsc.2024.08847",
+      "abstract": "An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the consensus. This optimism leads to lower initial yields and lower subsequent returns for newly issued bonds. Firms respond to this mispricing by increasing their debt, leverage, and investment, where the effects are concentrated among rated firms. Finally, rating agencies become more optimistic as their head economists’ property values increase. Our analysis shows how subjective beliefs drive aggregate financing and investment behavior through mispricing in credit markets. This paper was accepted by Camelia Kuhnen, finance. Funding: C. Wang acknowledges financial support from a Whitebox Advisors research grant from the International Center for Finance at Yale School of Management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08847 .",
+      "score": 75,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.06060",
+      "title": "Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-29",
+      "authors": "Shirley Tang",
+      "doi": "https://doi.org/10.1287/mnsc.2024.06060",
+      "url": "https://doi.org/10.1287/mnsc.2024.06060",
+      "abstract": "Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicity, I exploit state–year variation in public scrutiny to compare wells drilled in the same shale formations and time periods but exposed to different scrutiny environments. Heightened scrutiny is associated with lower use of toxic chemicals, and conservative bounds analyses indicate that this pattern is not explained solely by relabeling toxic ingredients as secrets. The transparency response, however, depends on appropriability conditions. Scrutiny is associated with fewer redactions only when disclosure presents lower imitation risks: in more concentrated local markets or when operators possess localized complementary assets that protect innovation rents without reliance on secrecy. By developing the concept of accountable secrecy, this paper bridges stakeholder governance, innovation strategy, and the resource-based view and identifies a critical boundary of stakeholder governance: whereas external pressure can force the internalization of social costs, transparency over process knowledge remains bounded by the need to protect competitive advantage. For policy, the implication is that effective disclosure regimes must make hazard-relevant conduct auditable and simultaneously main",
+      "score": 40,
+      "topics": [
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2024.07354",
+      "title": "Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-29",
+      "authors": "Bin Li, Megan Zhang",
+      "doi": "https://doi.org/10.1287/mnsc.2024.07354",
+      "url": "https://doi.org/10.1287/mnsc.2024.07354",
+      "abstract": "How does policy uncertainty influence resource extraction and its environmental consequences? We examine this question by exploiting the 2020 Supreme Court decision in McGirt v. Oklahoma, which substantially increased policy uncertainty in eastern Oklahoma while leaving the western part of the state unaffected. Using a difference-in-differences design, we find that drilling activity and oil production rose substantially following the ruling, suggesting that firms accelerated extraction under heightened uncertainty. High-resolution spatial emissions data reveal significant environmental costs: both methane and carbon dioxide emissions increased, as did emission intensity, indicating that environmental performance deteriorated even after accounting for higher output. Despite this surge in production, local residents obtained only modest economic benefits in employment and per capita income, whereas public health outcomes worsened. Our findings suggest that policy uncertainty can motivate firms to prioritize short-term economic gains over environmental performance. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.07354 .",
+      "score": 68,
+      "topics": [
+        "ESG",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
+    {
+      "id": "https://doi.org/10.1287/mnsc.2023.02905",
+      "title": "Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship",
+      "journal": "Management Science",
+      "discipline": "Management",
+      "date": "2026-12-29",
+      "authors": "Yuheng Ding",
+      "doi": "https://doi.org/10.1287/mnsc.2023.02905",
+      "url": "https://doi.org/10.1287/mnsc.2023.02905",
+      "abstract": "How does growing knowledge interdependence in firm innovation activities affect potential entrepreneurs’ decision to start their own business ventures? To answer this question, I adopt an abductive approach and leverage matched employee-employer data from the U.S. Census Bureau between 2000 and 2014. Results show that higher knowledge interdependence is negatively associated with employee entrepreneurship, and the negative effect is stronger among the highest-performing individuals. This indicates that knowledge interdependence does not merely create frictions that raise the bar for entry. Instead, because extreme performers act as central nodes connecting highly interdependent knowledge components, they face exceptionally high opportunity costs and a substantial value creation gap if they leave to form a new venture. Consequently, this structural barrier not only deters mobility but also creates positive selection in the quality and survival of startups founded by extreme performers. This paper was accepted by Alfonso Gambardella, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02905 .",
+      "score": 54,
+      "topics": [
+        "Corporate Finance",
+        "Interdisciplinary"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S33323087"
+    },
     {
       "id": "https://doi.org/10.1287/mnsc.2026.00195",
       "title": "The Dissemination of Short-Sellers’ Information",
@@ -2903,6 +3017,25 @@
       "source_id": "S160506855"
     },
     {
+      "id": "https://doi.org/10.1016/j.jacceco.2026.101974",
+      "title": "Cross-border spillover effects of corporate taxes",
+      "journal": "Journal of Accounting and Economics",
+      "discipline": "Accounting",
+      "date": "2026-12-01",
+      "authors": "Pietro Bonetti, Martin Jacob, Gaizka Ormazábal",
+      "doi": "https://doi.org/10.1016/j.jacceco.2026.101974",
+      "url": "https://doi.org/10.1016/j.jacceco.2026.101974",
+      "abstract": "This paper examines whether corporate tax changes generate cross-border spillover effects on investment along international supply chains. Using data on supplier-customer links for more than 29,000 publicly traded firms and exploiting variation in corporate tax rates across 54 countries over the period 2009-2023, we find that tax increases affecting suppliers or customers reduce investment by connected foreign firms. Consistent with tax incidence theory, the investment spillover effects are greater when firms operate in more competitive markets, are smaller in size, have weaker bargaining power, and face tighter financial constraints. We further show that higher supplier and customer taxes reduce connected firms’ profitability and lead firms to adjust their global supply-chain relationships. Overall, our findings indicate that corporate taxes can generate economically meaningful cross-border investment spillovers through supply-chain linkages.",
+      "score": 63,
+      "topics": [
+        "Corporate Finance"
+      ],
+      "ranking_status": "ABDC A* unverified",
+      "ranking_edition": null,
+      "source": "OpenAlex",
+      "source_id": "S62142384"
+    },
+    {
       "id": "https://doi.org/10.1111/jofi.70102",
       "title": "The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel",
       "journal": "The Journal of Finance",
@@ -3274,7 +3407,7 @@
       "journal": "Management Science",
       "discipline": "Management",
       "date": "2026-11-27",
-      "authors": "James Robert Brown, Gustav Martinsson",
+      "authors": "James R. Brown, Gustav Martinsson",
       "doi": "https://doi.org/10.1287/mnsc.2023.03394",
       "url": "https://doi.org/10.1287/mnsc.2023.03394",
       "abstract": "Higher taxes on corporate payouts increase the cost of financing with stock issues. As a result, corporate investments that rely on external equity financing should be particularly sensitive to payout tax rates. A large literature shows that firms rely extensively on stock issues to fund research and development (R&D), suggesting that the financing of R&D is a potentially important microlevel mechanism linking payout taxation with real corporate activity. We document a robust negative association between dividend tax rates and firm R&D investment in a broad sample of developed countries between 2000 and 2019. The negative relation between dividend taxes and R&D is concentrated in equity-dependent firms in high-R&D industries. R&D is more sensitive to dividend tax rates in countries with stock market–based financial systems. Dividend taxes are less important for investment in physical capital than for R&D. Higher dividend taxes are associated with less corporate financing with stock issues, particularly in firms with low internal cash flow. Our study highlights the importance of focusing on equity-dependent activities and firms to evaluate the real consequences of payout taxation. This paper was accepted by Gustavo Manso, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2023.03394 .",
